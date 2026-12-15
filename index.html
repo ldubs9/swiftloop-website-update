@@ -215,33 +215,45 @@
 
   <main id="top" tabindex="-1">
 
-    <!-- hero -->
-    <section class="hero">
-      <canvas id="scene" aria-hidden="true"></canvas>
+    <!-- hero — a tall track with a sticky stage: the first scroll unties the
+         particle knot into the ring while the headline hands over to the
+         signature. Below 768px the stage is a plain block again. -->
+    <section class="hero" id="hero">
+      <div class="hero-stage">
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="hero-fade" aria-hidden="true"></div>
 
-      <div class="hero-meta mono" aria-hidden="true">
-        <span>EST <b>2021</b></span>
-        <span>LAT <b>25.16°N</b></span>
-        <span>LON <b>55.20°E</b></span>
-        <span>STATUS <b class="accent">● OPEN</b></span>
-      </div>
-
-      <div class="hero-inner">
-        <h1 class="hero-title" id="heroTitle">
-          <span class="line-mask"><span>AI advice that</span></span>
-          <span class="line-mask"><span><span class="accent">moves first.</span></span></span>
-          <span class="line-mask"><span class="outline">Systems that</span></span>
-          <span class="line-mask"><span><span class="outline">make it</span> real.</span></span>
-        </h1>
-        <div class="hero-foot">
-          <p class="hero-sub gs-reveal">We help companies make the next technology move with confidence — <strong>advising on where AI creates leverage</strong>, then building the bespoke software, automations and interfaces that put it to work.</p>
-          <div class="hero-actions gs-reveal">
-            <a class="btn" href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20discuss%20an%20AI%20advisory%20or%20custom%20systems%20engagement." target="_blank" rel="noopener">Discuss the next move <span class="arrow">→</span></a>
-            <a class="btn btn--ghost" href="/portfolio">See the work</a>
+        <div class="hero-inner">
+          <h1 class="hero-title" id="heroTitle">
+            <span class="line-mask"><span>AI advice that</span></span>
+            <span class="line-mask"><span><span class="accent">moves first.</span></span></span>
+            <span class="line-mask"><span class="outline">Systems that</span></span>
+            <span class="line-mask"><span><span class="outline">make it</span> real.</span></span>
+          </h1>
+          <div class="hero-foot">
+            <p class="hero-sub gs-reveal">We help companies make the next technology move with confidence — <strong>advising on where AI creates leverage</strong>, then building the bespoke software, automations and interfaces that put it to work.</p>
+            <div class="hero-actions gs-reveal">
+              <a class="btn" href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20discuss%20an%20AI%20advisory%20or%20custom%20systems%20engagement." target="_blank" rel="noopener">Discuss the next move <span class="arrow">→</span></a>
+              <a class="btn btn--ghost" href="/portfolio">See the work</a>
+            </div>
           </div>
         </div>
-      </div>
 
+        <p class="hero-signature" id="heroSignature">
+          <span class="mono">The loop / closed</span>
+          <b>Designed by hand<i>.</i></b>
+          <b class="outline">Run by machine<i>.</i></b>
+        </p>
+
+        <div class="hero-bar mono" aria-hidden="true">
+          <span>EST <b>2021</b></span>
+          <span class="hero-bar-geo">LAT <b>25.16°N</b></span>
+          <span class="hero-bar-geo">LON <b>55.20°E</b></span>
+          <span>DXB <b data-clock>--:--:--</b></span>
+          <span>STATUS <b class="accent">● OPEN</b></span>
+          <span class="hero-bar-cue">Scroll <i></i></span>
+        </div>
+      </div>
     </section>
 
     <!-- marquee -->
@@ -266,161 +278,238 @@
       </div>
     </div>
 
-    <!-- services -->
-    <section class="section" id="services">
-      <div class="section-head">
-        <h2 class="section-title">What we<br />build, automate<br />&amp; advise</h2>
-        <span class="section-kicker mono">Services / 01—06</span>
-      </div>
+    <!-- services — sticky index on the left, one open row at a time on the right -->
+    <section class="section services" id="services">
+      <div class="split">
+        <div class="split-aside">
+          <span class="section-kicker mono">Services / 01—06</span>
+          <h2 class="section-title">What we<br />build, automate<br />&amp; advise</h2>
+          <div class="services-counter" aria-hidden="true">
+            <b id="serviceCount"><span>01</span></b>
+            <span class="mono">/ 06</span>
+          </div>
+        </div>
 
-      <div class="service-row gs-reveal">
-        <div class="service-link">
-          <span class="service-num mono">01</span>
-          <h3 class="service-name">Web Design &amp; Development</h3>
-          <div class="service-tags"><span>Next.js</span><span>WebGL</span><span>CMS</span></div>
-          <p class="service-desc">Custom marketing sites, e-commerce and product UI — engineered for speed and designed to turn attention into enquiries.</p>
-        </div>
-      </div>
-      <div class="service-row gs-reveal">
-        <div class="service-link">
-          <span class="service-num mono">02</span>
-          <h3 class="service-name">AI Workflow Automation</h3>
-          <div class="service-tags"><span>LLM Ops</span><span>n8n</span><span>APIs</span></div>
-          <p class="service-desc">We map repetitive operations — leads, invoices, reports and follow-ups — then connect data, models and approvals into pipelines your team can trust.</p>
-        </div>
-      </div>
-      <div class="service-row gs-reveal">
-        <div class="service-link">
-          <span class="service-num mono">03</span>
-          <h3 class="service-name">AI Advisory &amp; Adoption</h3>
-          <div class="service-tags"><span>Strategy</span><span>Governance</span><span>Enablement</span></div>
-          <p class="service-desc">We help leadership and operations teams separate useful AI from noise, define the roadmap, and stay involved through pilot, governance and adoption.</p>
-        </div>
-      </div>
-      <div class="service-row gs-reveal">
-        <div class="service-link">
-          <span class="service-num mono">04</span>
-          <h3 class="service-name">Custom Business Software</h3>
-          <div class="service-tags"><span>Platforms</span><span>Data</span><span>Workflows</span></div>
-          <p class="service-desc">Bespoke systems for the parts of the business off-the-shelf tools cannot fit — internal platforms, data surfaces, portals and operational workflows built around your reality.</p>
-        </div>
-      </div>
-      <div class="service-row gs-reveal">
-        <div class="service-link">
-          <span class="service-num mono">05</span>
-          <h3 class="service-name">AI Agents &amp; Assistants</h3>
-          <div class="service-tags"><span>RAG</span><span>Chat</span><span>Voice</span></div>
-          <p class="service-desc">Customer-facing agents trained on your knowledge base — qualifying leads, answering support, booking calls 24/7.</p>
-        </div>
-      </div>
-      <div class="service-row gs-reveal">
-        <div class="service-link">
-          <span class="service-num mono">06</span>
-          <h3 class="service-name">Brand, Motion &amp; 3D</h3>
-          <div class="service-tags"><span>Identity</span><span>GSAP</span><span>Three.js</span></div>
-          <p class="service-desc">Identity systems, brand guidelines and interactive 3D experiences that give your product a presence people can feel.</p>
+        <div class="services-list" id="servicesList">
+          <article class="service-row gs-reveal is-open">
+            <h3 class="service-heading">
+              <button class="service-head" type="button" aria-expanded="true" aria-controls="svc-01">
+                <span class="service-num mono">01</span>
+                <span class="service-name">Web Design &amp; Development</span>
+                <span class="service-toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service-panel" id="svc-01">
+              <div class="service-panel-inner">
+                <p class="service-desc">Custom marketing sites, e-commerce and product UI — engineered for speed and designed to turn attention into enquiries.</p>
+                <div class="service-tags"><span>Next.js</span><span>WebGL</span><span>CMS</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-row gs-reveal">
+            <h3 class="service-heading">
+              <button class="service-head" type="button" aria-expanded="false" aria-controls="svc-02">
+                <span class="service-num mono">02</span>
+                <span class="service-name">AI Workflow Automation</span>
+                <span class="service-toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service-panel" id="svc-02">
+              <div class="service-panel-inner">
+                <p class="service-desc">We map repetitive operations — leads, invoices, reports and follow-ups — then connect data, models and approvals into pipelines your team can trust.</p>
+                <div class="service-tags"><span>LLM Ops</span><span>n8n</span><span>APIs</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-row gs-reveal">
+            <h3 class="service-heading">
+              <button class="service-head" type="button" aria-expanded="false" aria-controls="svc-03">
+                <span class="service-num mono">03</span>
+                <span class="service-name">AI Advisory &amp; Adoption</span>
+                <span class="service-toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service-panel" id="svc-03">
+              <div class="service-panel-inner">
+                <p class="service-desc">We help leadership and operations teams separate useful AI from noise, define the roadmap, and stay involved through pilot, governance and adoption.</p>
+                <div class="service-tags"><span>Strategy</span><span>Governance</span><span>Enablement</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-row gs-reveal">
+            <h3 class="service-heading">
+              <button class="service-head" type="button" aria-expanded="false" aria-controls="svc-04">
+                <span class="service-num mono">04</span>
+                <span class="service-name">Custom Business Software</span>
+                <span class="service-toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service-panel" id="svc-04">
+              <div class="service-panel-inner">
+                <p class="service-desc">Bespoke systems for the parts of the business off-the-shelf tools cannot fit — internal platforms, data surfaces, portals and operational workflows built around your reality.</p>
+                <div class="service-tags"><span>Platforms</span><span>Data</span><span>Workflows</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-row gs-reveal">
+            <h3 class="service-heading">
+              <button class="service-head" type="button" aria-expanded="false" aria-controls="svc-05">
+                <span class="service-num mono">05</span>
+                <span class="service-name">AI Agents &amp; Assistants</span>
+                <span class="service-toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service-panel" id="svc-05">
+              <div class="service-panel-inner">
+                <p class="service-desc">Customer-facing agents trained on your knowledge base — qualifying leads, answering support, booking calls 24/7.</p>
+                <div class="service-tags"><span>RAG</span><span>Chat</span><span>Voice</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-row gs-reveal">
+            <h3 class="service-heading">
+              <button class="service-head" type="button" aria-expanded="false" aria-controls="svc-06">
+                <span class="service-num mono">06</span>
+                <span class="service-name">Brand, Motion &amp; 3D</span>
+                <span class="service-toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service-panel" id="svc-06">
+              <div class="service-panel-inner">
+                <p class="service-desc">Identity systems, brand guidelines and interactive 3D experiences that give your product a presence people can feel.</p>
+                <div class="service-tags"><span>Identity</span><span>GSAP</span><span>Three.js</span></div>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- process -->
+    <!-- process — the section pins while the ring draws itself through the
+         four phases, then closes back on its own start -->
     <section class="section process" id="process">
-      <div class="section-head">
-        <h2 class="section-title">The loop</h2>
-        <span class="section-kicker mono">Process / how we work</span>
-      </div>
+      <div class="process-pin">
+        <div class="section-head">
+          <h2 class="section-title">The loop</h2>
+          <span class="section-kicker mono">Process / how we work</span>
+        </div>
 
-      <div class="process-track">
-        <article class="process-step gs-reveal">
-          <svg class="step-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="22" cy="22" r="14"/><circle cx="22" cy="22" r="3" fill="currentColor" stroke="none"/><path d="M22 8V2M22 42v-6M8 22H2m40 0h-6"/></svg>
-          <div>
-            <span class="mono">Phase 01</span>
-            <h3>Map</h3>
-            <p>We start with the business question, then trace the workflows, data, approvals and friction underneath it — before recommending a tool.</p>
+        <div class="process-stage">
+          <div class="loop-dial" aria-hidden="true">
+            <svg class="loop-ring" viewBox="0 0 100 100">
+              <circle class="loop-ring-track" cx="50" cy="50" r="38" />
+              <circle class="loop-ring-fill" id="loopFill" cx="50" cy="50" r="38" pathLength="100" />
+            </svg>
+            <div class="loop-dial-core">
+              <span class="mono">Phase</span>
+              <b id="loopPhase">01</b>
+              <span class="mono">of 04</span>
+            </div>
+            <span class="loop-tick mono" data-tick="0">01 Map</span>
+            <span class="loop-tick mono" data-tick="1">02 Design</span>
+            <span class="loop-tick mono" data-tick="2">03 Automate</span>
+            <span class="loop-tick mono" data-tick="3">04 Iterate</span>
           </div>
-        </article>
-        <article class="process-step gs-reveal">
-          <svg class="step-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="14" height="14"/><rect x="24" y="24" width="14" height="14"/><path d="M20 13h12v11M13 20v12h11"/></svg>
-          <div>
-            <span class="mono">Phase 02</span>
-            <h3>Design</h3>
-            <p>We turn the roadmap into a system: the interface, data model, automations and human hand-offs designed as one coherent experience.</p>
-          </div>
-        </article>
-        <article class="process-step gs-reveal">
-          <svg class="step-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 22a12 12 0 0 1 21-8M34 22a12 12 0 0 1-21 8"/><path d="M31 7v7h-7M13 37v-7h7"/></svg>
-          <div>
-            <span class="mono">Phase 03</span>
-            <h3>Automate</h3>
-            <p>Agents, integrations and bespoke workflows go live behind the scenes — connected to the tools your team already uses, with control where it matters.</p>
-          </div>
-        </article>
-        <article class="process-step gs-reveal">
-          <svg class="step-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 6a16 16 0 1 1-11.3 4.7"/><path d="M10 4v8h8"/><circle cx="22" cy="22" r="3" fill="currentColor" stroke="none"/></svg>
-          <div>
-            <span class="mono">Phase 04</span>
-            <h3>Iterate</h3>
-            <p>We measure what changes, enable the people using it and keep improving the system as the business learns.</p>
-          </div>
-        </article>
-      </div>
 
-      <div class="process-loopline mono gs-reveal">
-        <span>Repeat</span><i></i><span>The system compounds</span>
+          <ol class="process-steps" id="processSteps">
+            <li class="process-step is-active">
+              <span class="mono">Phase 01</span>
+              <h3>Map</h3>
+              <div class="process-step-body"><div><p>We start with the business question, then trace the workflows, data, approvals and friction underneath it — before recommending a tool.</p></div></div>
+            </li>
+            <li class="process-step">
+              <span class="mono">Phase 02</span>
+              <h3>Design</h3>
+              <div class="process-step-body"><div><p>We turn the roadmap into a system: the interface, data model, automations and human hand-offs designed as one coherent experience.</p></div></div>
+            </li>
+            <li class="process-step">
+              <span class="mono">Phase 03</span>
+              <h3>Automate</h3>
+              <div class="process-step-body"><div><p>Agents, integrations and bespoke workflows go live behind the scenes — connected to the tools your team already uses, with control where it matters.</p></div></div>
+            </li>
+            <li class="process-step">
+              <span class="mono">Phase 04</span>
+              <h3>Iterate</h3>
+              <div class="process-step-body"><div><p>We measure what changes, enable the people using it and keep improving the system as the business learns.</p></div></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="process-loopline mono" id="processLoopline">
+          <span>Repeat</span><i></i><span>The system compounds</span>
+        </div>
       </div>
     </section>
 
-    <!-- work -->
-    <section class="section" id="work">
-      <div class="section-head">
-        <h2 class="section-title">Selected<br />work</h2>
-        <span class="section-kicker mono">Featured / live client work</span>
-      </div>
+    <!-- work — a native swipe rail by default; on wide screens the section
+         pins and the rail is driven by the scroll instead -->
+    <section class="section work" id="work">
+      <div class="work-pin">
+        <div class="section-head">
+          <h2 class="section-title">Selected work</h2>
+          <span class="section-kicker mono">Featured / live client work</span>
+        </div>
 
-      <div class="work-grid">
-        <a class="work-card gs-reveal" href="/portfolio#falcon">
-          <div class="work-media">
-            <img src="img/portfolio/falcon.jpg" alt="Falcon Timepieces — luxury watch e-commerce website built by SwiftLoop, Dubai" width="1446" height="906" loading="lazy" decoding="async" />
-          </div>
-          <div class="work-info">
-            <h3>Falcon Timepieces</h3>
-            <span class="mono">E-commerce × AI inventory — Dubai</span>
-          </div>
-        </a>
+        <div class="work-viewport" id="workViewport">
+          <div class="work-track" id="workTrack">
+            <a class="work-card" href="/portfolio#falcon">
+              <div class="work-media">
+                <img src="img/portfolio/falcon.jpg" alt="Falcon Timepieces — luxury watch e-commerce website built by SwiftLoop, Dubai" width="1446" height="906" loading="lazy" decoding="async" />
+              </div>
+              <div class="work-info">
+                <span class="work-index mono">01</span>
+                <h3>Falcon Timepieces</h3>
+                <span class="mono">E-commerce × AI inventory — Dubai</span>
+              </div>
+            </a>
 
-        <a class="work-card gs-reveal" href="/portfolio#mainspring">
-          <div class="work-media">
-            <img src="img/portfolio/mainspring.jpg" alt="Mainspring — e-commerce website built by SwiftLoop, Dubai" width="1441" height="912" loading="lazy" decoding="async" />
-          </div>
-          <div class="work-info">
-            <h3>Mainspring</h3>
-            <span class="mono">E-commerce × AI inventory — Dubai</span>
-          </div>
-        </a>
+            <a class="work-card" href="/portfolio#mainspring">
+              <div class="work-media">
+                <img src="img/portfolio/mainspring.jpg" alt="Mainspring — e-commerce website built by SwiftLoop, Dubai" width="1441" height="912" loading="lazy" decoding="async" />
+              </div>
+              <div class="work-info">
+                <span class="work-index mono">02</span>
+                <h3>Mainspring</h3>
+                <span class="mono">E-commerce × AI inventory — Dubai</span>
+              </div>
+            </a>
 
-        <a class="work-card gs-reveal" href="/portfolio#esmeywr">
-          <div class="work-media">
-            <img src="img/portfolio/esmeywr.jpg" alt="ESM EYWR — e-commerce website built by SwiftLoop, Montreal and Dubai" width="1442" height="908" loading="lazy" decoding="async" />
-          </div>
-          <div class="work-info">
-            <h3>ESM EYWR</h3>
-            <span class="mono">E-commerce × AI inventory — MTL / DXB</span>
-          </div>
-        </a>
+            <a class="work-card" href="/portfolio#esmeywr">
+              <div class="work-media">
+                <img src="img/portfolio/esmeywr.jpg" alt="ESM EYWR — e-commerce website built by SwiftLoop, Montreal and Dubai" width="1442" height="908" loading="lazy" decoding="async" />
+              </div>
+              <div class="work-info">
+                <span class="work-index mono">03</span>
+                <h3>ESM EYWR</h3>
+                <span class="mono">E-commerce × AI inventory — MTL / DXB</span>
+              </div>
+            </a>
 
-        <a class="work-card gs-reveal" href="/portfolio#brrnbarre">
-          <div class="work-media">
-            <img src="img/portfolio/brrnbarre.jpg" alt="BRRN BARRE — website and booking system built by SwiftLoop, Dubai" width="1406" height="908" loading="lazy" decoding="async" />
-          </div>
-          <div class="work-info">
-            <h3>BRRN BARRE</h3>
-            <span class="mono">Website × booking — Dubai</span>
-          </div>
-        </a>
-      </div>
+            <a class="work-card" href="/portfolio#brrnbarre">
+              <div class="work-media">
+                <img src="img/portfolio/brrnbarre.jpg" alt="BRRN BARRE — website and booking system built by SwiftLoop, Dubai" width="1406" height="908" loading="lazy" decoding="async" />
+              </div>
+              <div class="work-info">
+                <span class="work-index mono">04</span>
+                <h3>BRRN BARRE</h3>
+                <span class="mono">Website × booking — Dubai</span>
+              </div>
+            </a>
 
-      <div class="work-more gs-reveal">
-        <a class="btn btn--ghost" href="/portfolio">All projects <span class="arrow">→</span></a>
+            <a class="work-card work-card--more" href="/portfolio">
+              <span class="mono">Portfolio</span>
+              <b>All projects</b>
+              <span class="work-more-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="work-progress" aria-hidden="true"><i id="workBar"></i></div>
       </div>
     </section>
 
@@ -430,30 +519,53 @@
         <h2 class="section-title">More than<br />a website</h2>
         <span class="section-kicker mono">Advisory / custom systems</span>
       </div>
-      <div class="systems-preview-intro gs-reveal">
-        <p>The public-facing work is one part of the studio. A large part happens behind the scenes: advising teams through AI adoption and engineering bespoke software and automations around their operating reality. Much of that work is delivered privately for clients, so it cannot always be shown as a public case study.</p>
+
+      <p class="statement" id="statement">The public-facing work is one part of the studio. A large part happens behind the scenes: advising teams through AI adoption and engineering bespoke software and automations around their operating reality. Much of that work is delivered privately for clients, so it cannot always be shown as a public case study.</p>
+      <div class="statement-cta gs-reveal">
         <a class="btn btn--ghost" href="/systems">See how we work <span class="arrow">→</span></a>
       </div>
+
       <div class="systems-preview-grid">
         <article class="system-preview-item gs-reveal">
+          <svg class="system-glyph" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="20" pathLength="1" />
+            <circle cx="32" cy="32" r="7" pathLength="1" />
+            <path d="M32 4v12M32 48v12M4 32h12M48 32h12" pathLength="1" />
+          </svg>
           <div class="system-preview-meta mono"><span class="accent">01</span><span>Advisory</span></div>
           <h3>AI strategy</h3>
           <p>Clarify where AI creates leverage, what should remain human, and which opportunities deserve a real business case.</p>
           <span class="system-preview-status mono">Map / prioritise / decide</span>
         </article>
         <article class="system-preview-item gs-reveal">
+          <svg class="system-glyph" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="6" y="8" width="30" height="20" pathLength="1" />
+            <rect x="28" y="36" width="30" height="20" pathLength="1" />
+            <path d="M21 28v18h7M43 36V18h-7" pathLength="1" />
+          </svg>
           <div class="system-preview-meta mono"><span class="accent">02</span><span>Custom systems</span></div>
           <h3>Bespoke platforms</h3>
           <p>Internal tools, portals, dashboards and data surfaces built for the work generic software cannot quite hold.</p>
           <span class="system-preview-status mono">Built around your reality</span>
         </article>
         <article class="system-preview-item gs-reveal">
+          <svg class="system-glyph" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="10" cy="32" r="5" pathLength="1" />
+            <circle cx="54" cy="12" r="5" pathLength="1" />
+            <circle cx="54" cy="52" r="5" pathLength="1" />
+            <path d="M15 32h14M29 32c10 0 8-20 20-20M29 32c10 0 8 20 20 20" pathLength="1" />
+          </svg>
           <div class="system-preview-meta mono"><span class="accent">03</span><span>Automation</span></div>
           <h3>Connected operations</h3>
           <p>Models, APIs, approvals and workflows connected into systems that reduce friction without removing judgement.</p>
           <span class="system-preview-status mono">Data / agents / workflows</span>
         </article>
         <article class="system-preview-item gs-reveal">
+          <svg class="system-glyph" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="12" y="28" width="40" height="28" pathLength="1" />
+            <path d="M20 28V18a12 12 0 0 1 24 0v10" pathLength="1" />
+            <path d="M32 38v8" pathLength="1" />
+          </svg>
           <div class="system-preview-meta mono"><span class="accent">04</span><span>Private delivery</span></div>
           <h3>Complex client work</h3>
           <p>Heavy bespoke software and automation engagements delivered quietly, with examples available when the work can be shown.</p>
@@ -472,39 +584,43 @@
 
     <!-- FAQ -->
     <section class="section faq" id="faq">
-      <div class="section-head">
-        <h2 class="section-title">Questions,<br />answered</h2>
-        <span class="section-kicker mono">FAQ / websites, systems &amp; adoption</span>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item gs-reveal" open>
-          <summary><h3>How much does a website cost in Dubai?</h3></summary>
-          <p>Most builds land between <strong>AED 4,000 and 7,000</strong> — it comes down to how many pages you need and how much we're automating behind them. Want it handled for the long haul? We also run monthly retainers that keep the design sharp and the systems looping.</p>
-        </details>
-        <details class="faq-item gs-reveal">
-          <summary><h3>How do you build a website for a business?</h3></summary>
-          <p>Four phases, one loop. We <strong>map</strong> your funnel and your busywork, <strong>design</strong> it live in the browser, <strong>automate</strong> the work that runs behind it, then <strong>iterate</strong> every month as the data comes in. Built on a modern stack so it stays fast — and never stops improving.</p>
-        </details>
-        <details class="faq-item gs-reveal">
-          <summary><h3>Do you build luxury and jewelry websites?</h3></summary>
-          <p>Often — jewelry and luxury brands are some of our favourite work. Pieces like <strong>Velora Fine Jewelry</strong> and <strong>Falcon Timepieces</strong> are usually bilingual (English / Arabic), with AI quietly keeping the inventory in check.</p>
-        </details>
-        <details class="faq-item gs-reveal">
-          <summary><h3>Where is SwiftLoop based?</h3></summary>
-          <p>We're a <strong>Dubai</strong> studio, working across the UAE — and remotely with brands just about anywhere. Designed by hand here, running on autopilot wherever you are.</p>
-        </details>
-        <details class="faq-item gs-reveal">
-          <summary><h3>What does SwiftLoop do for companies adopting AI?</h3></summary>
-          <p>We work with leadership and operations teams to map current workflows, identify useful AI opportunities, choose what to build or buy, and create a practical adoption roadmap. Engagements can include pilots, implementation support, governance and team enablement.</p>
-        </details>
-        <details class="faq-item gs-reveal">
-          <summary><h3>What kind of custom systems does SwiftLoop build?</h3></summary>
-          <p>We build bespoke internal platforms, portals, dashboards, data models, AI workflows and automations around the way a company actually operates. The work can span strategy, architecture, implementation, integrations, governance and ongoing iteration.</p>
-        </details>
-        <details class="faq-item gs-reveal">
-          <summary><h3>Can SwiftLoop work with an existing team?</h3></summary>
-          <p>Yes. We can advise leadership, work alongside an internal technology team, lead a focused pilot, or take responsibility for the full build. The engagement is shaped around your existing people, systems, constraints and appetite for change.</p>
-        </details>
+      <div class="split">
+        <div class="split-aside">
+          <span class="section-kicker mono">FAQ / websites, systems &amp; adoption</span>
+          <h2 class="section-title">Questions,<br />answered</h2>
+          <a class="btn btn--ghost gs-reveal" href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%20have%20a%20question%20about%20working%20together." target="_blank" rel="noopener">Ask us directly <span class="arrow">→</span></a>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item gs-reveal" name="faq" open>
+            <summary><h3>How much does a website cost in Dubai?</h3></summary>
+            <p>Most builds land between <strong>AED 4,000 and 7,000</strong> — it comes down to how many pages you need and how much we're automating behind them. Want it handled for the long haul? We also run monthly retainers that keep the design sharp and the systems looping.</p>
+          </details>
+          <details class="faq-item gs-reveal" name="faq">
+            <summary><h3>How do you build a website for a business?</h3></summary>
+            <p>Four phases, one loop. We <strong>map</strong> your funnel and your busywork, <strong>design</strong> it live in the browser, <strong>automate</strong> the work that runs behind it, then <strong>iterate</strong> every month as the data comes in. Built on a modern stack so it stays fast — and never stops improving.</p>
+          </details>
+          <details class="faq-item gs-reveal" name="faq">
+            <summary><h3>Do you build luxury and jewelry websites?</h3></summary>
+            <p>Often — jewelry and luxury brands are some of our favourite work. Pieces like <strong>Velora Fine Jewelry</strong> and <strong>Falcon Timepieces</strong> are usually bilingual (English / Arabic), with AI quietly keeping the inventory in check.</p>
+          </details>
+          <details class="faq-item gs-reveal" name="faq">
+            <summary><h3>Where is SwiftLoop based?</h3></summary>
+            <p>We're a <strong>Dubai</strong> studio, working across the UAE — and remotely with brands just about anywhere. Designed by hand here, running on autopilot wherever you are.</p>
+          </details>
+          <details class="faq-item gs-reveal" name="faq">
+            <summary><h3>What does SwiftLoop do for companies adopting AI?</h3></summary>
+            <p>We work with leadership and operations teams to map current workflows, identify useful AI opportunities, choose what to build or buy, and create a practical adoption roadmap. Engagements can include pilots, implementation support, governance and team enablement.</p>
+          </details>
+          <details class="faq-item gs-reveal" name="faq">
+            <summary><h3>What kind of custom systems does SwiftLoop build?</h3></summary>
+            <p>We build bespoke internal platforms, portals, dashboards, data models, AI workflows and automations around the way a company actually operates. The work can span strategy, architecture, implementation, integrations, governance and ongoing iteration.</p>
+          </details>
+          <details class="faq-item gs-reveal" name="faq">
+            <summary><h3>Can SwiftLoop work with an existing team?</h3></summary>
+            <p>Yes. We can advise leadership, work alongside an internal technology team, lead a focused pilot, or take responsibility for the full build. The engagement is shaped around your existing people, systems, constraints and appetite for change.</p>
+          </details>
+        </div>
       </div>
     </section>
 
@@ -564,5 +680,6 @@
   </script>
   <script type="module" src="js/scene.js"></script>
   <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
 </body>
 </html>
