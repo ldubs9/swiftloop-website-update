@@ -20,6 +20,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bilingual Websites (English/Arabic): What RTL Design Really Involves" />
   <meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" />
+  <link rel="alternate" type="application/rss+xml" title="SwiftLoop Journal" href="/feed.xml" />
   <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
   <link rel="preload" href="/fonts/mirava-regular.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/oxanium-variable.woff2" as="font" type="font/woff2" crossorigin />
@@ -45,10 +46,11 @@
       <a href="/#services">Services</a>
       <a href="/#process">Process</a>
       <a href="/portfolio">Portfolio</a>
+      <a href="/systems">Systems</a>
       <a href="/journal" class="is-active">Journal</a>
     </nav>
     <div class="nav-tail">
-      <a href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener" class="btn btn--small nav-cta">Start a project</a>
+      <a href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20discuss%20a%20website%2C%20custom%20software%20or%20AI%20advisory%20engagement." target="_blank" rel="noopener" class="btn btn--small nav-cta">Start a conversation</a>
       <button class="theme-toggle" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.3M12 19.3v2.3M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.4 12h2.3M19.3 12h2.3M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
@@ -61,8 +63,9 @@
       <a href="/#services"><i>01</i>Services</a>
       <a href="/#process"><i>02</i>Process</a>
       <a href="/portfolio"><i>03</i>Portfolio</a>
-      <a href="/journal"><i>04</i>Journal</a>
-      <a href="/#contact"><i>05</i>Contact</a>
+      <a href="/systems"><i>04</i>Systems</a>
+      <a href="/journal"><i>05</i>Journal</a>
+      <a href="/#contact"><i>06</i>Contact</a>
     </nav>
     <div class="menu-foot mono">
       <a href="https://wa.me/971509725199" target="_blank" rel="noopener">WA +971 50 972 5199</a>
@@ -70,59 +73,69 @@
     </div>
   </div>
   <main id="top" tabindex="-1">
-    <article>
+    <article class="article">
       <header class="article-hero article-wrap">
-        <a href="/journal" class="article-back">← Back to journal</a>
+        <div class="article-hero-top">
+          <a href="/journal" class="article-back">← Back to journal</a>
+          <span class="mono article-no">Entry <b>007</b></span>
+        </div>
         <div class="jr-meta"><span class="cat">Web Design</span><i class="dot"></i><span>13 Jun 2025</span><i class="dot"></i><span>4 min</span><i class="dot"></i><span class="article-author">By SwiftLoop Studio</span></div>
         <h1 class="article-title">Bilingual Websites (English/Arabic): What RTL Design Really Involves</h1>
         <p class="article-lede">Building a proper Arabic/English website is more than translation. Here's what right-to-left design really takes — and why it matters in the UAE.</p>
       </header>
       <figure class="article-figure"><div class="frame"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Typography and layout detail" fetchpriority="high" decoding="async" /></div></figure>
-      <div class="article-body">
-      <p>In the UAE, an Arabic option isn't a nice-to-have. For luxury and local-facing brands, it's the difference between a site that speaks to your customer and one that talks past them. But doing it well takes more than feeding your copy through a translator.</p>
-      <h2>Translation is the easy 10%</h2>
-      <p>The hard part is that Arabic reads right-to-left (RTL). When the language flips, the whole interface should flip with it — and most sites don't.</p>
-      <ul><li><strong>Layout mirrors.</strong> Navigation, logos, buttons and image placement move to the opposite side. A back arrow should point the other way.</li><li><strong>Text alignment changes.</strong> Body copy aligns right. Numbers and Latin brand names stay left-to-right inside an otherwise RTL line.</li><li><strong>Typography is different.</strong> Arabic needs a typeface designed for it — proper letterforms, generous line height, balanced weight against your Latin font.</li><li><strong>Icons and motion</strong> that imply direction need rethinking, not just flipping.</li></ul>
-      <h2>Why machine translation isn't enough</h2>
-      <p>Arabic carries register and nuance. A literal translation of premium English copy often lands as stiff or formal in ways that undercut a luxury brand. We work with native copy, not auto-translate, because for a jeweler or a watch dealer the <em>tone</em> is the product.</p>
-      <h2>The technical side, briefly</h2>
-      <p>A good bilingual build uses a single codebase that adapts, with <code>dir=&quot;rtl&quot;</code> and <code>lang</code> attributes set correctly so screen readers and search engines understand both versions. Each language gets clean, indexable URLs — so you rank in Arabic search and English search alike.</p>
-      <h2>What this means for your business</h2>
-      <p>Done right, a bilingual site widens your market without doubling your work. One brand, two audiences, equally respected. Done lazily — a broken mirror layout, robotic Arabic — it quietly signals that one of those audiences was an afterthought.</p>
-      <p>For premium UAE brands, that signal costs more than the build.</p>
-      <hr />
-      <p><em>Planning an Arabic-first or bilingual launch? We build both, properly. <a href="mailto:info@swiftloop.tech">info@swiftloop.tech</a> · WhatsApp +971 50 972 5199.</em></p>
-      </div>
-      <div class="article-end">
-        <span class="mono">Designed by hand, run by machine.</span>
-        <div class="article-share" aria-label="Share">
-          <a href="https://twitter.com/intent/tweet?text=Bilingual%20Websites%20(English%2FArabic)%3A%20What%20RTL%20Design%20Really%20Involves&url=https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fbilingual-arabic-english-websites-rtl" target="_blank" rel="noopener" aria-label="Share on X">X</a>
-          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fbilingual-arabic-english-websites-rtl" target="_blank" rel="noopener" aria-label="Share on LinkedIn">in</a>
-          <a href="https://wa.me/?text=Bilingual%20Websites%20(English%2FArabic)%3A%20What%20RTL%20Design%20Really%20Involves%20https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fbilingual-arabic-english-websites-rtl" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WA</a>
+      <div class="article-layout">
+        <aside class="article-rail" id="articleRail" aria-label="In this entry"></aside>
+        <div class="article-body" id="articleBody">
+        <p>In the UAE, an Arabic option isn't a nice-to-have. For luxury and local-facing brands, it's the difference between a site that speaks to your customer and one that talks past them. But doing it well takes more than feeding your copy through a translator.</p>
+        <h2 id="translation-is-the-easy-10">Translation is the easy 10%</h2>
+        <p>The hard part is that Arabic reads right-to-left (RTL). When the language flips, the whole interface should flip with it — and most sites don't.</p>
+        <ul><li><strong>Layout mirrors.</strong> Navigation, logos, buttons and image placement move to the opposite side. A back arrow should point the other way.</li><li><strong>Text alignment changes.</strong> Body copy aligns right. Numbers and Latin brand names stay left-to-right inside an otherwise RTL line.</li><li><strong>Typography is different.</strong> Arabic needs a typeface designed for it — proper letterforms, generous line height, balanced weight against your Latin font.</li><li><strong>Icons and motion</strong> that imply direction need rethinking, not just flipping.</li></ul>
+        <h2 id="why-machine-translation-isn-t-enough">Why machine translation isn't enough</h2>
+        <p>Arabic carries register and nuance. A literal translation of premium English copy often lands as stiff or formal in ways that undercut a luxury brand. We work with native copy, not auto-translate, because for a jeweler or a watch dealer the <em>tone</em> is the product.</p>
+        <h2 id="the-technical-side-briefly">The technical side, briefly</h2>
+        <p>A good bilingual build uses a single codebase that adapts, with <code>dir=&quot;rtl&quot;</code> and <code>lang</code> attributes set correctly so screen readers and search engines understand both versions. Each language gets clean, indexable URLs — so you rank in Arabic search and English search alike.</p>
+        <h2 id="what-this-means-for-your-business">What this means for your business</h2>
+        <p>Done right, a bilingual site widens your market without doubling your work. One brand, two audiences, equally respected. Done lazily — a broken mirror layout, robotic Arabic — it quietly signals that one of those audiences was an afterthought.</p>
+        <p>For premium UAE brands, that signal costs more than the build.</p>
+        <hr />
+        <p><em>Planning an Arabic-first or bilingual launch? We build both, properly. <a href="mailto:info@swiftloop.tech">info@swiftloop.tech</a> · WhatsApp +971 50 972 5199.</em></p>
+        </div>
+        <div class="article-end">
+          <span class="mono">Designed by hand, run by machine.</span>
+          <div class="article-share" aria-label="Share">
+            <a href="https://twitter.com/intent/tweet?text=Bilingual%20Websites%20(English%2FArabic)%3A%20What%20RTL%20Design%20Really%20Involves&url=https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fbilingual-arabic-english-websites-rtl" target="_blank" rel="noopener" aria-label="Share on X">X</a>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fbilingual-arabic-english-websites-rtl" target="_blank" rel="noopener" aria-label="Share on LinkedIn">in</a>
+            <a href="https://wa.me/?text=Bilingual%20Websites%20(English%2FArabic)%3A%20What%20RTL%20Design%20Really%20Involves%20https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fbilingual-arabic-english-websites-rtl" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WA</a>
+          </div>
         </div>
       </div>
     </article>
+    <nav class="article-pager" aria-label="More entries">
+      <a class="pager-link pager-prev" href="/journal/whatsapp-bots-for-uae-businesses"><span class="mono">← Previous entry</span><strong>WhatsApp Bots for UAE Businesses: A Practical Guide</strong></a>
+      <a class="pager-link pager-next" href="/journal/portfolio-websites-for-interior-designers"><span class="mono">Next entry →</span><strong>Portfolio Websites for Interior Designers</strong></a>
+    </nav>
     <section class="related">
-      <div class="section-head"><h2 class="section-title">Keep reading</h2><span class="section-kicker mono">More from the journal</span></div>
-      <div class="related-grid"><a class="jr-card" href="/journal/domain-hosting-uae-business-ae-vs-com">
-        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1606868306217-dbf5046868d2?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Server and hosting concept" loading="lazy" /></div>
+      <div class="section-head"><h2 class="section-title">Keep reading</h2><span class="section-kicker mono">More in Web Design</span></div>
+      <div class="related-grid"><a class="jr-card" href="/journal/homepage-mistakes-that-lose-clients">
+        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Typography and layout detail" loading="lazy" decoding="async" /></div>
         <div class="jr-card-body">
-          <div class="jr-meta"><span class="cat">Web Design</span><i class="dot"></i><span>3 min</span></div>
-          <h3>Choosing a Domain &amp; Hosting for a UAE Business (.ae vs .com)</h3>
+          <div class="jr-meta"><span class="cat">Web Design</span><i class="dot"></i><span>9 Oct 2026</span><i class="dot"></i><span>4 min</span></div>
+          <h3>7 Homepage Mistakes That Lose Clients in Five Seconds</h3>
         </div>
       </a>
-      <a class="jr-card" href="/journal/instagram-to-website-uae-smes">
-        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Phone showing social media" loading="lazy" /></div>
+      <a class="jr-card" href="/journal/ecommerce-payments-uae-tabby-tamara-apple-pay">
+        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Contactless payment with a card" loading="lazy" decoding="async" /></div>
         <div class="jr-card-body">
-          <div class="jr-meta"><span class="cat">Web Design</span><i class="dot"></i><span>3 min</span></div>
-          <h3>From Instagram-Only to a Real Website: A Guide for UAE SMEs</h3>
+          <div class="jr-meta"><span class="cat">Web Design</span><i class="dot"></i><span>2 Oct 2026</span><i class="dot"></i><span>4 min</span></div>
+          <h3>Setting Up Payments for a UAE Online Store: Tabby, Tamara, Apple Pay &amp; More</h3>
         </div>
       </a>
-      <a class="jr-card" href="/journal/web-design-abu-dhabi-businesses">
-        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Abu Dhabi cityscape" loading="lazy" /></div>
+      <a class="jr-card" href="/journal/gitex-event-landing-pages-uae">
+        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Conference and event stage" loading="lazy" decoding="async" /></div>
         <div class="jr-card-body">
-          <div class="jr-meta"><span class="cat">Web Design</span><i class="dot"></i><span>3 min</span></div>
-          <h3>Web Design for Abu Dhabi Businesses</h3>
+          <div class="jr-meta"><span class="cat">Web Design</span><i class="dot"></i><span>31 Jul 2026</span><i class="dot"></i><span>3 min</span></div>
+          <h3>High-Converting Event &amp; GITEX Landing Pages for UAE Companies</h3>
         </div>
       </a></div>
     </section>
@@ -140,19 +153,38 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="nav-logo">Swift<em>Loop</em><em>.</em></span>
-        <p>A web-design and AI-automation studio. Designed by hand, run by machine.</p>
+        <p>A Dubai studio for AI advisory, bespoke systems, automation and digital experiences. Strategy first. Built to work.</p>
+        <address class="footer-addr mono">Dubai, United Arab Emirates</address>
       </div>
-      <div class="footer-col"><h3 class="mono">Studio</h3><a href="/#services">Services</a><a href="/#process">Process</a><a href="/portfolio">Portfolio</a><a href="/journal">Journal</a></div>
-      <div class="footer-col"><h3 class="mono">Social</h3><a href="https://www.linkedin.com/company/135106065/" target="_blank" rel="noopener">LinkedIn</a><span class="footer-soon">X / Twitter <i>Soon</i></span></div>
-      <div class="footer-col"><h3 class="mono">Contact</h3><a href="https://wa.me/971509725199" target="_blank" rel="noopener">WhatsApp +971 50 972 5199</a><a href="mailto:info@swiftloop.tech">info@swiftloop.tech</a></div>
+      <div class="footer-col">
+        <h3 class="mono">Studio</h3>
+        <a href="/#services">Services</a>
+        <a href="/#process">Process</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/systems">Systems</a>
+        <a href="/journal">Journal</a>
+        <a href="/docs">Knowledge</a>
+      </div>
+      <div class="footer-col">
+        <h3 class="mono">Social</h3>
+        <a href="https://www.linkedin.com/company/135106065/" target="_blank" rel="noopener">LinkedIn</a>
+        <span class="footer-soon">X / Twitter <i>Soon</i></span>
+      </div>
+      <div class="footer-col">
+        <h3 class="mono">Contact</h3>
+        <a href="https://wa.me/971509725199" target="_blank" rel="noopener">WhatsApp +971 50 972 5199</a>
+        <a href="mailto:info@swiftloop.tech">info@swiftloop.tech</a>
+      </div>
     </div>
-    <div class="footer-base mono"><span>© 2026 SwiftLoop Studio</span><span>Dubai / Remote — GMT+4</span></div>
+    <div class="footer-base mono">
+      <span>© 2026 SwiftLoop Studio</span>
+      <span>Dubai / Remote — GMT+4</span>
+    </div>
   </footer>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
   <script src="/js/main.js" defer></script>
-  <script>
-    (function(){var bar=document.getElementById("readProgress");if(!bar)return;function p(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.transform="scaleX("+(m>0?Math.min(1,h.scrollTop/m):0)+")";}addEventListener("scroll",p,{passive:true});p();})();
-  </script>
+  <script src="/js/reader.js" defer></script>
 </body>
 </html>

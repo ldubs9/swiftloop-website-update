@@ -1,92 +1,55 @@
-# SwiftLoop Journal — Supabase setup
+# SwiftLoop Journal — publishing and the Supabase copy
 
-The journal pages (`/journal` and `/journal/<slug>`) read from the
-`public.swiftloop_articles` table at runtime using the public anon key. Row Level
-Security keeps the anon key read-only and limited to published rows.
+## How the journal is published now
 
-## One-time setup
-
-1. **Create the table + policies**
-   In the Supabase dashboard → SQL Editor, run [`schema.sql`](schema.sql).
-
-2. **Seed the 75 articles**
-   In the same SQL Editor, run [`seed.sql`](seed.sql).
-   It uses `on conflict (slug) do update`, so it is safe to re-run.
-
-3. **Connect the site**
-   Open `js/supabase-config.js` and paste your values from
-   Supabase → Project Settings → API:
-   ```js
-   window.SUPABASE_CONFIG = {
-     url: "https://<your-ref>.supabase.co",
-     anonKey: "<anon public key>",
-   };
-   ```
-   The anon key is safe to ship to the browser — RLS restricts it to reading
-   `published = true` rows only.
-
-That's it. `/journal` lists every published entry (newest = featured);
-`/journal/<slug>` renders the article from its markdown `body`.
-
-## Regenerating content
-
-The markdown files in `content/articles/` are the source of truth.
-After editing them (or to re-date them), run:
-
-```bash
-node scripts/generate-seed.mjs
-```
-
-The generator **mixes topics** (a category round-robin so the timeline is varied,
-never clustered) and assigns **Friday** dates: the first 60 articles get past
-Fridays (newest = 2026-06-19), and the final 15 get future Fridays
-(2026-06-26 → 2026-10-02). It rewrites each `date:`, regenerates
-`supabase/seed.sql`, and rebuilds `sitemap.xml` (scheduled entries excluded until
-live). Then re-run `seed.sql` in Supabase to push the changes.
-
-Tune the split with the `SCHEDULED` constant and the dating in
-`scripts/generate-seed.mjs`.
-
-## Scheduling (how future posts go live by themselves)
-
-Every row is stored with `published = true`. What gates visibility is
-**`published_at`**: the RLS policy (and the site's queries) only return rows where
-`published_at <= now()`. So a row dated next Friday is simply invisible until that
-Friday arrives — then it appears automatically, becomes the new featured (hero)
-entry, and drops into the grid. **No cron, no redeploy.** The 15 scheduled
-articles will publish one per week for the next 15 weeks on their own.
-
-To check what's queued: `select slug, published_at from swiftloop_articles where published_at > now() order by published_at;`
-
-## Publishing / unpublishing
-
-- **Hide instantly:** set `published = false` on a row.
-- **Publish now instead of waiting:** set its `published_at` to the past.
-- **Reschedule:** change `published_at` to any future timestamp.
-- **Featured (hero) card:** it's automatic — the newest *live* entry is featured,
-  so it rolls forward each week as scheduled posts go live. (The `featured` column
-  exists if you ever want to pin a specific one; the site prefers a `featured = true`
-  row if present, otherwise newest-live.)
-
-## Pre-rendered HTML (for SEO + JS-free AI crawlers)
-
-Live articles are also built to fully static, on-brand HTML so crawlers that
-don't run JavaScript still get the complete content:
+The markdown files in `content/articles/` are the source of truth, and the site
+no longer needs the database to show them. One script builds everything:
 
 ```bash
 node scripts/prerender.mjs
 ```
 
-This writes `journal/<slug>/index.html` for every **live** article (date <=
-today), straight from the markdown in `content/articles/`. Vercel serves static
-files before `vercel.json` rewrites, so `/journal/<slug>` returns the prerendered
-page; `/journal/:slug -> /article.html` (the JS version) remains the fallback for
-slugs without a static file.
+For every article whose `date:` has arrived (Dubai time) it writes:
 
-Scheduled posts are intentionally **not** prerendered until their date arrives.
-When a scheduled post goes live it is served by the JS `article.html` fallback;
-re-run `node scripts/prerender.mjs` and redeploy (e.g. weekly) to materialise its
-static page too. Override the cutoff with `PRERENDER_TODAY=YYYY-MM-DD`.
+- `journal/<slug>/index.html` — the full static article page
+- `journal/articles.json` — the list the `/journal` page reads (search, topics, load more)
+- the first twelve cards inside `journal/index.html`, so the list is in the HTML itself
+- `sitemap.xml` and `feed.xml`
+- `supabase/sync.sql` — an optional upsert that brings the database copy in line
 
-The `/journal` listing remains the client-rendered app; crawlers discover the
-articles via `sitemap.xml`, which lists every live entry.
+Articles dated in the future produce nothing at all: no page, no list entry, no
+sitemap line, no feed item. Running the script twice on the same day changes no
+files. Preview another day with `PRERENDER_TODAY=YYYY-MM-DD node scripts/prerender.mjs`
+(then run it again without the variable to put things back).
+
+## Scheduling (how queued posts go live by themselves)
+
+`.github/workflows/journal.yml` runs the script every morning at 09:10 Dubai time
+and commits whatever changed. A commit to `main` is a deploy, so an article dated
+for a Friday goes live that Friday morning with no one touching anything. On days
+with nothing due there is no commit.
+
+To queue a new article: add a markdown file to `content/articles/` with a future
+`date:` and push. To move one, change its `date:`. To release one early, set its
+date to today and run the workflow by hand from the Actions tab.
+
+To see the queue: `grep "^date:" content/articles/*.md | sort -t: -k3 | tail -25`
+
+## Do not run `scripts/generate-seed.mjs`
+
+That older script holds a fixed list of the first 75 slugs and **re-dates every
+article** it knows about. Running it now would shuffle published dates and drop
+the newer articles from its output. It is kept for reference only.
+
+## The database copy (optional)
+
+`article.html` (the fallback for a `/journal/<slug>` without a static page) and
+the journal list's fallback still read `public.swiftloop_articles` through the
+public anon key. Every live article has a static page, so the fallback is rarely
+reached. To keep the table in step anyway, paste `supabase/sync.sql` into the
+Supabase SQL editor now and then; it is safe to re-run. Row Level Security only
+returns rows where `published = true` and `published_at <= now()`, so queued rows
+stay hidden there too.
+
+- **Hide a row instantly:** set `published = false`.
+- **First-time setup of the table:** run [`schema.sql`](schema.sql), then `sync.sql`.

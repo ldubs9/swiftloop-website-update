@@ -1,0 +1,47 @@
+# Releases the journal on schedule.
+#
+# Every article in content/articles/ carries a date. scripts/prerender.mjs
+# builds a page, a list entry, a sitemap line and a feed item for each one
+# whose date has arrived in Dubai, and nothing for those still to come. This
+# job runs that script each morning and commits whatever changed, which is
+# what puts a queued Friday article live. On a day with nothing due, the
+# script changes no files and no commit is made.
+name: Journal release
+
+on:
+  schedule:
+    # 05:10 UTC = 09:10 in Dubai, just after an article's 09:00 release time
+    - cron: "10 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: journal-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build the journal
+        run: node scripts/prerender.mjs
+
+      - name: Commit what changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing due today."
+            exit 0
+          fi
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(journal): release $(TZ=Asia/Dubai date +%F)"
+          git push

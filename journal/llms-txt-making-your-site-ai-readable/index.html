@@ -20,6 +20,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="llms.txt: Making Your Site Readable to AI" />
   <meta name="twitter:image" content="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" />
+  <link rel="alternate" type="application/rss+xml" title="SwiftLoop Journal" href="/feed.xml" />
   <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
   <link rel="preload" href="/fonts/mirava-regular.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/oxanium-variable.woff2" as="font" type="font/woff2" crossorigin />
@@ -45,10 +46,11 @@
       <a href="/#services">Services</a>
       <a href="/#process">Process</a>
       <a href="/portfolio">Portfolio</a>
+      <a href="/systems">Systems</a>
       <a href="/journal" class="is-active">Journal</a>
     </nav>
     <div class="nav-tail">
-      <a href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener" class="btn btn--small nav-cta">Start a project</a>
+      <a href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20discuss%20a%20website%2C%20custom%20software%20or%20AI%20advisory%20engagement." target="_blank" rel="noopener" class="btn btn--small nav-cta">Start a conversation</a>
       <button class="theme-toggle" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.3M12 19.3v2.3M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.4 12h2.3M19.3 12h2.3M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
@@ -61,8 +63,9 @@
       <a href="/#services"><i>01</i>Services</a>
       <a href="/#process"><i>02</i>Process</a>
       <a href="/portfolio"><i>03</i>Portfolio</a>
-      <a href="/journal"><i>04</i>Journal</a>
-      <a href="/#contact"><i>05</i>Contact</a>
+      <a href="/systems"><i>04</i>Systems</a>
+      <a href="/journal"><i>05</i>Journal</a>
+      <a href="/#contact"><i>06</i>Contact</a>
     </nav>
     <div class="menu-foot mono">
       <a href="https://wa.me/971509725199" target="_blank" rel="noopener">WA +971 50 972 5199</a>
@@ -70,46 +73,70 @@
     </div>
   </div>
   <main id="top" tabindex="-1">
-    <article>
+    <article class="article">
       <header class="article-hero article-wrap">
-        <a href="/journal" class="article-back">← Back to journal</a>
+        <div class="article-hero-top">
+          <a href="/journal" class="article-back">← Back to journal</a>
+          <span class="mono article-no">Entry <b>056</b></span>
+        </div>
         <div class="jr-meta"><span class="cat">SEO &amp; AI Search</span><i class="dot"></i><span>22 May 2026</span><i class="dot"></i><span>3 min</span><i class="dot"></i><span class="article-author">By SwiftLoop Studio</span></div>
         <h1 class="article-title">llms.txt: Making Your Site Readable to AI</h1>
         <p class="article-lede">A small text file can tell AI exactly who you are and what you do. Here's what llms.txt is, why it matters, and how to write one.</p>
       </header>
       <figure class="article-figure"><div class="frame"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Code and text on a screen" fetchpriority="high" decoding="async" /></div></figure>
-      <div class="article-body">
-      <p>For decades, websites have shipped a <code>robots.txt</code> file telling search engines how to crawl them. There's now a younger sibling for the AI era: <code>llms.txt</code> — a plain summary of your business, written for large language models to read. It's small, simple, and quietly powerful.</p>
-      <h2>What it is</h2>
-      <p><code>llms.txt</code> is a markdown file placed at the root of your domain (yoursite.com/llms.txt). Inside, in clean prose, you state the things you want an AI to know: who you are, what you do, where you're based, how to contact you, your key pages. No code, no tricks — just clear facts, structured for a machine to absorb.</p>
-      <h2>Why it matters</h2>
-      <p>When someone asks an AI about businesses like yours, the model relies on what it can read and trust. A well-written llms.txt hands it the facts directly, in your words — reducing the chance it gets your details wrong or skips you entirely. It's the difference between hoping the AI pieces you together from scattered pages and simply <em>telling</em> it.</p>
-      <h2>What goes in a good one</h2>
-      <ul><li><strong>A one-line summary</strong> of what you do and who you serve.</li><li><strong>Your core services</strong>, stated plainly.</li><li><strong>Location and contact</strong> — especially important for a local business.</li><li><strong>Pricing or positioning</strong>, if you're comfortable stating it.</li><li><strong>Links to key pages</strong> the AI should know about.</li></ul>
-      <p>Keep it factual and tight. This isn't marketing copy — it's a briefing.</p>
-      <h2>Is it a magic bullet?</h2>
-      <p>No. AI also reads your actual site, your reviews, your listings. llms.txt complements those; it doesn't replace good content or a consistent presence. But it's low effort and forward-looking — and most of your competitors don't have one yet.</p>
-      <h2>The bigger principle</h2>
-      <p>llms.txt is one piece of a wider idea: structure your whole presence so machines understand it clearly. Clean headings, factual answers, consistent details everywhere. Do that, and you're legible to both the customer and the AI they increasingly ask first.</p>
-      <hr />
-      <p><em>Want your site built to be read by humans and AI alike? We do both by default. <a href="mailto:info@swiftloop.tech">info@swiftloop.tech</a> · WhatsApp +971 50 972 5199.</em></p>
-      </div>
-      <div class="article-end">
-        <span class="mono">Designed by hand, run by machine.</span>
-        <div class="article-share" aria-label="Share">
-          <a href="https://twitter.com/intent/tweet?text=llms.txt%3A%20Making%20Your%20Site%20Readable%20to%20AI&url=https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fllms-txt-making-your-site-ai-readable" target="_blank" rel="noopener" aria-label="Share on X">X</a>
-          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fllms-txt-making-your-site-ai-readable" target="_blank" rel="noopener" aria-label="Share on LinkedIn">in</a>
-          <a href="https://wa.me/?text=llms.txt%3A%20Making%20Your%20Site%20Readable%20to%20AI%20https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fllms-txt-making-your-site-ai-readable" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WA</a>
+      <div class="article-layout">
+        <aside class="article-rail" id="articleRail" aria-label="In this entry"></aside>
+        <div class="article-body" id="articleBody">
+        <p>For decades, websites have shipped a <code>robots.txt</code> file telling search engines how to crawl them. There's now a younger sibling for the AI era: <code>llms.txt</code> — a plain summary of your business, written for large language models to read. It's small, simple, and quietly powerful.</p>
+        <h2 id="what-it-is">What it is</h2>
+        <p><code>llms.txt</code> is a markdown file placed at the root of your domain (yoursite.com/llms.txt). Inside, in clean prose, you state the things you want an AI to know: who you are, what you do, where you're based, how to contact you, your key pages. No code, no tricks — just clear facts, structured for a machine to absorb.</p>
+        <h2 id="why-it-matters">Why it matters</h2>
+        <p>When someone asks an AI about businesses like yours, the model relies on what it can read and trust. A well-written llms.txt hands it the facts directly, in your words — reducing the chance it gets your details wrong or skips you entirely. It's the difference between hoping the AI pieces you together from scattered pages and simply <em>telling</em> it.</p>
+        <h2 id="what-goes-in-a-good-one">What goes in a good one</h2>
+        <ul><li><strong>A one-line summary</strong> of what you do and who you serve.</li><li><strong>Your core services</strong>, stated plainly.</li><li><strong>Location and contact</strong> — especially important for a local business.</li><li><strong>Pricing or positioning</strong>, if you're comfortable stating it.</li><li><strong>Links to key pages</strong> the AI should know about.</li></ul>
+        <p>Keep it factual and tight. This isn't marketing copy — it's a briefing.</p>
+        <h2 id="is-it-a-magic-bullet">Is it a magic bullet?</h2>
+        <p>No. AI also reads your actual site, your reviews, your listings. llms.txt complements those; it doesn't replace good content or a consistent presence. But it's low effort and forward-looking — and most of your competitors don't have one yet.</p>
+        <h2 id="the-bigger-principle">The bigger principle</h2>
+        <p>llms.txt is one piece of a wider idea: structure your whole presence so machines understand it clearly. Clean headings, factual answers, consistent details everywhere. Do that, and you're legible to both the customer and the AI they increasingly ask first.</p>
+        <hr />
+        <p><em>Want your site built to be read by humans and AI alike? We do both by default. <a href="mailto:info@swiftloop.tech">info@swiftloop.tech</a> · WhatsApp +971 50 972 5199.</em></p>
+        </div>
+        <div class="article-end">
+          <span class="mono">Designed by hand, run by machine.</span>
+          <div class="article-share" aria-label="Share">
+            <a href="https://twitter.com/intent/tweet?text=llms.txt%3A%20Making%20Your%20Site%20Readable%20to%20AI&url=https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fllms-txt-making-your-site-ai-readable" target="_blank" rel="noopener" aria-label="Share on X">X</a>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fllms-txt-making-your-site-ai-readable" target="_blank" rel="noopener" aria-label="Share on LinkedIn">in</a>
+            <a href="https://wa.me/?text=llms.txt%3A%20Making%20Your%20Site%20Readable%20to%20AI%20https%3A%2F%2Fwww.swiftloop.tech%2Fjournal%2Fllms-txt-making-your-site-ai-readable" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WA</a>
+          </div>
         </div>
       </div>
     </article>
+    <nav class="article-pager" aria-label="More entries">
+      <a class="pager-link pager-prev" href="/journal/building-a-watch-resale-marketplace"><span class="mono">← Previous entry</span><strong>Building a Watch Resale Marketplace: Inventory, Authentication, Trust</strong></a>
+      <a class="pager-link pager-next" href="/journal/domain-hosting-uae-business-ae-vs-com"><span class="mono">Next entry →</span><strong>Choosing a Domain &amp; Hosting for a UAE Business (.ae vs .com)</strong></a>
+    </nav>
     <section class="related">
-      <div class="section-head"><h2 class="section-title">Keep reading</h2><span class="section-kicker mono">More from the journal</span></div>
-      <div class="related-grid"><a class="jr-card" href="/journal/seo-for-dubai-businesses-2026">
-        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1571677246347-5040e090ff14?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Search and analytics on a laptop" loading="lazy" /></div>
+      <div class="section-head"><h2 class="section-title">Keep reading</h2><span class="section-kicker mono">More in SEO &amp; AI Search</span></div>
+      <div class="related-grid"><a class="jr-card" href="/journal/schema-markup-explained-for-business-owners">
+        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="3D abstract render" loading="lazy" decoding="async" /></div>
         <div class="jr-card-body">
-          <div class="jr-meta"><span class="cat">SEO &amp; AI Search</span><i class="dot"></i><span>4 min</span></div>
-          <h3>SEO for Dubai Businesses in 2026: What Still Works</h3>
+          <div class="jr-meta"><span class="cat">SEO &amp; AI Search</span><i class="dot"></i><span>6 Nov 2026</span><i class="dot"></i><span>4 min</span></div>
+          <h3>Schema Markup Explained for Business Owners</h3>
+        </div>
+      </a>
+      <a class="jr-card" href="/journal/local-seo-google-business-profile-dubai">
+        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Map and location search on a phone" loading="lazy" decoding="async" /></div>
+        <div class="jr-card-body">
+          <div class="jr-meta"><span class="cat">SEO &amp; AI Search</span><i class="dot"></i><span>25 Sept 2026</span><i class="dot"></i><span>4 min</span></div>
+          <h3>Local SEO &amp; Google Business Profile for Dubai Businesses</h3>
+        </div>
+      </a>
+      <a class="jr-card" href="/journal/get-found-by-ai-search-aeo-geo">
+        <div class="jr-card-media"><img src="https://images.unsplash.com/photo-1676277791608-ac54525aa94d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="AI assistant on a screen" loading="lazy" decoding="async" /></div>
+        <div class="jr-card-body">
+          <div class="jr-meta"><span class="cat">SEO &amp; AI Search</span><i class="dot"></i><span>24 Jul 2026</span><i class="dot"></i><span>4 min</span></div>
+          <h3>How to Get Your Business Found by AI Search (AEO / GEO)</h3>
         </div>
       </a></div>
     </section>
@@ -127,19 +154,38 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="nav-logo">Swift<em>Loop</em><em>.</em></span>
-        <p>A web-design and AI-automation studio. Designed by hand, run by machine.</p>
+        <p>A Dubai studio for AI advisory, bespoke systems, automation and digital experiences. Strategy first. Built to work.</p>
+        <address class="footer-addr mono">Dubai, United Arab Emirates</address>
       </div>
-      <div class="footer-col"><h3 class="mono">Studio</h3><a href="/#services">Services</a><a href="/#process">Process</a><a href="/portfolio">Portfolio</a><a href="/journal">Journal</a></div>
-      <div class="footer-col"><h3 class="mono">Social</h3><a href="https://www.linkedin.com/company/135106065/" target="_blank" rel="noopener">LinkedIn</a><span class="footer-soon">X / Twitter <i>Soon</i></span></div>
-      <div class="footer-col"><h3 class="mono">Contact</h3><a href="https://wa.me/971509725199" target="_blank" rel="noopener">WhatsApp +971 50 972 5199</a><a href="mailto:info@swiftloop.tech">info@swiftloop.tech</a></div>
+      <div class="footer-col">
+        <h3 class="mono">Studio</h3>
+        <a href="/#services">Services</a>
+        <a href="/#process">Process</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/systems">Systems</a>
+        <a href="/journal">Journal</a>
+        <a href="/docs">Knowledge</a>
+      </div>
+      <div class="footer-col">
+        <h3 class="mono">Social</h3>
+        <a href="https://www.linkedin.com/company/135106065/" target="_blank" rel="noopener">LinkedIn</a>
+        <span class="footer-soon">X / Twitter <i>Soon</i></span>
+      </div>
+      <div class="footer-col">
+        <h3 class="mono">Contact</h3>
+        <a href="https://wa.me/971509725199" target="_blank" rel="noopener">WhatsApp +971 50 972 5199</a>
+        <a href="mailto:info@swiftloop.tech">info@swiftloop.tech</a>
+      </div>
     </div>
-    <div class="footer-base mono"><span>© 2026 SwiftLoop Studio</span><span>Dubai / Remote — GMT+4</span></div>
+    <div class="footer-base mono">
+      <span>© 2026 SwiftLoop Studio</span>
+      <span>Dubai / Remote — GMT+4</span>
+    </div>
   </footer>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
   <script src="/js/main.js" defer></script>
-  <script>
-    (function(){var bar=document.getElementById("readProgress");if(!bar)return;function p(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.transform="scaleX("+(m>0?Math.min(1,h.scrollTop/m):0)+")";}addEventListener("scroll",p,{passive:true});p();})();
-  </script>
+  <script src="/js/reader.js" defer></script>
 </body>
 </html>
