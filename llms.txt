@@ -1,50 +1,49 @@
 # SwiftLoop
 
-> SwiftLoop is a web design, custom software and AI systems studio based in Dubai, UAE. We build conversion-focused websites, private operational platforms and reusable automations — and advise companies on adopting new technology without losing control of the work.
+> SwiftLoop is a Dubai-based studio that advises companies on practical AI adoption and builds bespoke software, automations, websites and digital systems.
 
-## What SwiftLoop does
-- **Web design & development (Dubai):** custom marketing sites, e-commerce, and product UI built with Next.js, WebGL and headless CMS, engineered for speed and Core Web Vitals.
-- **Luxury & jewelry website creation:** bilingual (English/Arabic) luxury e-commerce for jewelry, watches and premium brands, with AI-assisted inventory.
-- **AI workflow automation:** replacing repetitive operations (leads, invoices, reports, follow-ups) with self-running pipelines.
-- **AI agents & assistants:** RAG chat, support and voice agents trained on a client's knowledge base.
-- **Custom business software:** private dashboards, portals, data models and role-aware workflows built around how a company actually operates.
-- **AI advisory & adoption:** workflow audits, use-case prioritization, build/buy decisions, pilots, governance and team enablement for companies moving from experimentation to dependable systems.
-- **Dealer OS:** a reusable Telegram-first, Supabase and n8n operations layer for high-touch retail, designed to adapt across watches, eyewear, jewellery and other inventory-led businesses.
-- **Brand, motion & 3D:** identity systems and interactive Three.js / GSAP experiences.
+## Core pages
 
-## Location & contact
-- Based in Dubai, United Arab Emirates. Serves Dubai, UAE and remote clients worldwide.
-- WhatsApp: +971 50 972 5199
-- Email: info@swiftloop.tech
-- Website: https://www.swiftloop.tech
+- [Home](https://www.swiftloop.tech/): SwiftLoop's AI advisory, custom systems, web design, automation and implementation services.
+- [Systems and AI Advisory](https://www.swiftloop.tech/systems): How SwiftLoop maps workflows, pilots useful AI, and builds private operational software.
+- [Portfolio](https://www.swiftloop.tech/portfolio): Public examples covering luxury e-commerce, configurators, booking systems and custom web experiences.
+- [Journal](https://www.swiftloop.tech/journal): Field notes on web design, AI automation, branding, custom systems and SEO for UAE businesses.
+- [Knowledge base](https://www.swiftloop.tech/docs): Stable answers about AI adoption, custom systems, workflow automation and web design.
+- [RSS feed](https://www.swiftloop.tech/feed.xml): Machine-readable updates for published SwiftLoop Journal entries.
+- [Sitemap](https://www.swiftloop.tech/sitemap.xml): XML index of the public pages and journal entries on this domain.
 
-## Pricing (typical)
-- One-time website builds typically range AED 4,000–7,000 depending on scope.
-- Ongoing monthly retainers available for design + automation upkeep.
-- Referral offer: one month free for successful referrals.
+## Services
 
-## How we work (the loop)
-1. **Map** — audit the funnel and operations.
-2. **Design** — prototype interface, motion and message in-browser; test with users.
-3. **Automate** — deploy AI agents and integrations behind the site.
-4. **Iterate** — report on results and tune design and prompts monthly.
+- [AI adoption advisory](https://www.swiftloop.tech/systems): Workflow mapping, opportunity scoring, bounded pilots and practical adoption roadmaps.
+- [Custom business software](https://www.swiftloop.tech/systems): Private operational platforms, dashboards, portals and admin panels built around the client's work.
+- [AI workflow automation](https://www.swiftloop.tech/#services): Automations for leads, invoices, reports, follow-ups and other repeatable business processes.
+- [Web design and development](https://www.swiftloop.tech/#services): Custom marketing sites, e-commerce, product interfaces and digital experiences.
+- [AI agents and assistants](https://www.swiftloop.tech/#services): Bounded RAG, support and voice-agent systems connected to a company's knowledge and workflows.
 
-## Selected work
-- Velora Fine Jewelry — luxury jewelry e-commerce (EN/AR)
-- Falcon Timepieces — luxury watch e-commerce, Dubai
-- Mainspring — e-commerce, Dubai
-- ESM EYWR — e-commerce (Montreal / Dubai)
-- BRRN BARRE — website + booking, Dubai
-- Creative Finishings — website, Dubai
+## Selected journal resources
 
-## Bespoke systems and software
-- **Dealer OS:** reusable high-touch retail operations layer with Telegram-first intake, schema-adaptable Supabase data, n8n workflows, AI-assisted product capture, inventory, listings and customer intelligence.
-- **Dealer CRM Platform:** bespoke dealer CRM and operations platform with catalogue/inventory lifecycle, bidirectional website publishing, supplier and purchase records, expenses, recurring costs, invoice/PDF and reporting surfaces.
-- **Talent Agency Management Software:** bespoke agency platform designed to cover talent, contacts, deals, campaigns, deliverables, meetings, revenue and secure client workspaces, with a planned custom AI agent system for platform guidance, next actions, workflow intake and bounded automation when complete.
-- **Admin panels:** protected back-office environments for product and operations teams, with product editing, image ordering, permissions, availability and status controls, reporting, configuration and supporting workflow utilities.
-- Much of this bespoke systems work is delivered privately, so it is not always represented as a public case study; the systems page describes the capabilities without exposing client data, credentials or engagement details.
+- [What Is AI Workflow Automation?](https://www.swiftloop.tech/journal/what-is-ai-workflow-automation): A plain-language explanation of AI workflow automation, use cases and implementation boundaries.
+- [Custom AI Chatbots vs Off-the-Shelf Bots](https://www.swiftloop.tech/journal/custom-ai-chatbots-vs-off-the-shelf): Trade-offs between generic chatbot widgets and bespoke assistants.
+- [How Long Does a Custom Website Take in the UAE?](https://www.swiftloop.tech/journal/how-long-to-build-a-custom-website-uae): A practical timeline for planning and building a custom website in the UAE.
+- [SEO for Dubai Businesses in 2026](https://www.swiftloop.tech/journal/seo-for-dubai-businesses-2026): Current SEO and AI-search considerations for businesses operating in Dubai.
+- [llms.txt: Making Your Site Readable to AI](https://www.swiftloop.tech/journal/llms-txt-making-your-site-ai-readable): What llms.txt is and how it can provide a concise machine-readable site index.
+- [Web Design for Abu Dhabi Businesses](https://www.swiftloop.tech/journal/web-design-abu-dhabi-businesses): Website planning considerations for businesses serving Abu Dhabi.
+- [Web Design for Real Estate Companies in Dubai](https://www.swiftloop.tech/journal/web-design-for-real-estate-companies-dubai): How real-estate websites can support trust, listings and qualified enquiries.
+- [Bilingual Arabic-English Websites](https://www.swiftloop.tech/journal/bilingual-arabic-english-websites-rtl): Practical considerations for Arabic, English and RTL website experiences.
+- [Multi-Location Websites for UAE Businesses](https://www.swiftloop.tech/journal/multi-location-websites-uae): Structuring one brand website for distinct Dubai, Abu Dhabi and Sharjah locations.
+- [Building a Watch Resale Marketplace](https://www.swiftloop.tech/journal/building-a-watch-resale-marketplace): Inventory, authentication and trust systems for luxury watch resale.
 
-## Key pages
-- Home: https://www.swiftloop.tech/
-- Portfolio: https://www.swiftloop.tech/portfolio
-- Systems & AI Advisory: https://www.swiftloop.tech/systems
+## Key facts
+
+- Based in Dubai, United Arab Emirates; available remotely.
+- Public site focus: AI adoption advisory, bespoke systems, automation, web design and digital experiences.
+- Founded: 2021, according to the site identity information.
+- Primary language: English; the studio also discusses Arabic-English and RTL experiences for UAE businesses.
+- Contact: info@swiftloop.tech.
+
+## Contact
+
+- Website: https://www.swiftloop.tech/
+- Email: mailto:info@swiftloop.tech
+- LinkedIn: https://www.linkedin.com/company/135106065/
+- WhatsApp: https://wa.me/971509725199

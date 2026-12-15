@@ -58,7 +58,7 @@
     if (ld) {
       ld.textContent = JSON.stringify({
         "@context": "https://schema.org",
-        "@type": "BlogPosting",
+        "@type": "Article",
         headline: a.title,
         description: a.description || "",
         image: a.image ? [a.image] : undefined,
@@ -77,7 +77,8 @@
     document.getElementById("artMeta").innerHTML =
       '<span class="cat">' + esc(a.category) + "</span>" +
       '<i class="dot"></i><span>' + fmtDate(a.published_at) + "</span>" +
-      (a.read_time ? '<i class="dot"></i><span>' + esc(a.read_time) + "</span>" : "");
+      (a.read_time ? '<i class="dot"></i><span>' + esc(a.read_time) + "</span>" : "") +
+      '<i class="dot"></i><span class="article-author">By SwiftLoop Studio</span>';
 
     // title (masked reveal)
     var titleEl = document.getElementById("artTitle");

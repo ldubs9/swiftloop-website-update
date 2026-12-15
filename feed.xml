@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SwiftLoop Journal</title>
+    <link>https://www.swiftloop.tech/journal</link>
+    <description>Field notes on web design, AI automation, branding and custom systems for premium businesses in Dubai and the UAE.</description>
+    <language>en-AE</language>
+    <atom:link href="https://www.swiftloop.tech/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 22 Sep 2026 08:52:37 +0000</lastBuildDate>
+    <item>
+      <title>Membership &amp; Loyalty Systems for Dubai Brands</title>
+      <link>https://www.swiftloop.tech/journal/membership-loyalty-systems-dubai-brands</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/membership-loyalty-systems-dubai-brands</guid>
+      <pubDate>Fri, 19 Jun 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[Loyalty is cheaper than acquisition. Here's how Dubai brands can build custom membership and loyalty systems that actually bring customers back. <p><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Membership &amp; Loyalty Systems for Dubai Brands" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>What Goes Into a Brand Identity System</title>
+      <link>https://www.swiftloop.tech/journal/what-goes-into-brand-identity-system</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/what-goes-into-brand-identity-system</guid>
+      <pubDate>Fri, 12 Jun 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[A walk through everything inside a proper brand identity — beyond the logo — and why each piece earns its place. <p><img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="What Goes Into a Brand Identity System" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Automating Bayut &amp; Property Finder Leads for Dubai Brokers</title>
+      <link>https://www.swiftloop.tech/journal/real-estate-lead-automation-dubai-brokers</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/real-estate-lead-automation-dubai-brokers</guid>
+      <pubDate>Fri, 05 Jun 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[Dubai property leads arrive fast and die faster. Here's how to automate Bayut, Property Finder and Dubizzle enquiries so your brokers reply first and win. <p><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Automating Bayut &amp; Property Finder Leads for Dubai Brokers" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Choosing a Domain &amp; Hosting for a UAE Business (.ae vs .com)</title>
+      <link>https://www.swiftloop.tech/journal/domain-hosting-uae-business-ae-vs-com</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/domain-hosting-uae-business-ae-vs-com</guid>
+      <pubDate>Fri, 29 May 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[Should you use .ae or .com? Where should your site be hosted for UAE visitors? A practical guide to the foundations most businesses get wrong. <p><img src="https://images.unsplash.com/photo-1606868306217-dbf5046868d2?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Choosing a Domain &amp; Hosting for a UAE Business (.ae vs .com)" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>llms.txt: Making Your Site Readable to AI</title>
+      <link>https://www.swiftloop.tech/journal/llms-txt-making-your-site-ai-readable</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/llms-txt-making-your-site-ai-readable</guid>
+      <pubDate>Fri, 22 May 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[A small text file can tell AI exactly who you are and what you do. Here's what llms.txt is, why it matters, and how to write one. <p><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="llms.txt: Making Your Site Readable to AI" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Building a Watch Resale Marketplace: Inventory, Authentication, Trust</title>
+      <link>https://www.swiftloop.tech/journal/building-a-watch-resale-marketplace</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/building-a-watch-resale-marketplace</guid>
+      <pubDate>Fri, 15 May 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[Scaling from a dealer to a true resale marketplace takes real systems. Here's what's under the hood of a watch platform that buyers trust. <p><img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Building a Watch Resale Marketplace: Inventory, Authentication, Trust" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Luxury Car Dealership &amp; Rental Websites in Dubai</title>
+      <link>https://www.swiftloop.tech/journal/luxury-car-dealership-rental-websites-dubai</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/luxury-car-dealership-rental-websites-dubai</guid>
+      <pubDate>Fri, 08 May 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[Dubai runs on exotic cars. Here's what a luxury dealership or rental website needs to present the metal, build trust, and convert high-value enquiries. <p><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Luxury Car Dealership &amp; Rental Websites in Dubai" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>What&#x27;s a Retainer — and Why Every SwiftLoop Build Ships With One</title>
+      <link>https://www.swiftloop.tech/journal/why-every-build-ships-with-a-retainer</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/why-every-build-ships-with-a-retainer</guid>
+      <pubDate>Fri, 01 May 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[A website isn't a one-time purchase — it's a living system. Here's why we attach a care retainer to every build by default. <p><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="What&#x27;s a Retainer — and Why Every SwiftLoop Build Ships With One" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Customizer Web Apps for Furniture and Interiors</title>
+      <link>https://www.swiftloop.tech/journal/customizer-web-apps-for-furniture-interiors</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/customizer-web-apps-for-furniture-interiors</guid>
+      <pubDate>Fri, 24 Apr 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[Let customers design their own sofa, kitchen or fit-out online and watch orders grow. Here's how customizer apps work for furniture and interiors. <p><img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Customizer Web Apps for Furniture and Interiors" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Custom Branding vs Generic Logos: What You&#x27;re Really Buying</title>
+      <link>https://www.swiftloop.tech/journal/custom-branding-vs-generic-logos</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/custom-branding-vs-generic-logos</guid>
+      <pubDate>Fri, 17 Apr 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[A AED 50 logo and a brand identity are not the same purchase. Here's the difference — and why it matters more for premium businesses. <p><img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Custom Branding vs Generic Logos: What You&#x27;re Really Buying" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Getting Verified on the WhatsApp Business API in the UAE</title>
+      <link>https://www.swiftloop.tech/journal/whatsapp-business-api-setup-uae</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/whatsapp-business-api-setup-uae</guid>
+      <pubDate>Fri, 10 Apr 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[The WhatsApp Business API unlocks automation and the green tick — but setup trips up most UAE businesses. Here's how it works and how to do it right. <p><img src="https://images.unsplash.com/photo-1611746872915-64382b5c76da?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Getting Verified on the WhatsApp Business API in the UAE" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>From Instagram-Only to a Real Website: A Guide for UAE SMEs</title>
+      <link>https://www.swiftloop.tech/journal/instagram-to-website-uae-smes</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/instagram-to-website-uae-smes</guid>
+      <pubDate>Fri, 03 Apr 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[Plenty of UAE businesses run entirely on Instagram. Here's why a real website is the upgrade that unlocks growth — and how to make the move without losing momentum. <p><img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="From Instagram-Only to a Real Website: A Guide for UAE SMEs" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>SEO for Dubai Businesses in 2026: What Still Works</title>
+      <link>https://www.swiftloop.tech/journal/seo-for-dubai-businesses-2026</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/seo-for-dubai-businesses-2026</guid>
+      <pubDate>Fri, 27 Mar 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[SEO has changed, but it isn't dead. Here's what actually moves rankings for a Dubai business in 2026 — and what to stop wasting money on. <p><img src="https://images.unsplash.com/photo-1571677246347-5040e090ff14?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="SEO for Dubai Businesses in 2026: What Still Works" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Why Your Luxury Brand Needs an Arabic-First Option</title>
+      <link>https://www.swiftloop.tech/journal/why-your-luxury-brand-needs-arabic-first</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/why-your-luxury-brand-needs-arabic-first</guid>
+      <pubDate>Fri, 20 Mar 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[In the Gulf's luxury market, Arabic isn't a translation afterthought — it's a sign of respect that drives high-value sales. Here's why. <p><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Why Your Luxury Brand Needs an Arabic-First Option" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design for Law Firms in the UAE</title>
+      <link>https://www.swiftloop.tech/journal/web-design-law-firms-uae</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-law-firms-uae</guid>
+      <pubDate>Fri, 13 Mar 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[A law firm's website sells credibility and discretion. Here's what UAE firms need — authority, clarity, and a build that brings the right clients to the table. <p><img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design for Law Firms in the UAE" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>The Loop: How SwiftLoop Builds (Map, Design, Automate, Iterate)</title>
+      <link>https://www.swiftloop.tech/journal/the-swiftloop-loop-process</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/the-swiftloop-loop-process</guid>
+      <pubDate>Fri, 06 Mar 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[SwiftLoop's four-phase process, explained. How we move from auditing your funnel to a self-running system — and why it's a loop, not a line. <p><img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="The Loop: How SwiftLoop Builds (Map, Design, Automate, Iterate)" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>AI Inventory Management for Product Businesses</title>
+      <link>https://www.swiftloop.tech/journal/ai-inventory-management-for-product-businesses</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/ai-inventory-management-for-product-businesses</guid>
+      <pubDate>Fri, 27 Feb 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[For a product business, inventory errors cost sales and trust. Here's how AI-assisted inventory keeps stock accurate everywhere, automatically. <p><img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="AI Inventory Management for Product Businesses" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>What Is a Design System — and Why Your Brand Needs One</title>
+      <link>https://www.swiftloop.tech/journal/what-is-a-design-system</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/what-is-a-design-system</guid>
+      <pubDate>Fri, 20 Feb 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[A design system is the rulebook that keeps your brand consistent everywhere. Here's what's inside one and why it saves you money. <p><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="What Is a Design System — and Why Your Brand Needs One" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Automating VAT-Compliant Invoicing in the UAE</title>
+      <link>https://www.swiftloop.tech/journal/vat-invoicing-automation-uae</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/vat-invoicing-automation-uae</guid>
+      <pubDate>Fri, 13 Feb 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[UAE VAT and FTA rules make invoicing fiddly and error-prone by hand. Here's how to automate compliant invoices so your books stay clean as you grow. <p><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Automating VAT-Compliant Invoicing in the UAE" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design for Abu Dhabi Businesses</title>
+      <link>https://www.swiftloop.tech/journal/web-design-abu-dhabi-businesses</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-abu-dhabi-businesses</guid>
+      <pubDate>Fri, 06 Feb 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[Abu Dhabi isn't just Dubai's quieter neighbour — it's a distinct market. Here's what businesses in the capital need from a website built for their audience. <p><img src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design for Abu Dhabi Businesses" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>E-commerce for Luxury Brands: The Details That Signal Premium</title>
+      <link>https://www.swiftloop.tech/journal/ecommerce-details-that-signal-premium</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/ecommerce-details-that-signal-premium</guid>
+      <pubDate>Fri, 30 Jan 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[Customers decide if your brand is premium in seconds — from details most owners overlook. Here are the ones that actually move perception. <p><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="E-commerce for Luxury Brands: The Details That Signal Premium" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design for Medical &amp; Dental Clinics in Dubai</title>
+      <link>https://www.swiftloop.tech/journal/web-design-medical-dental-clinics-dubai</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-medical-dental-clinics-dubai</guid>
+      <pubDate>Fri, 23 Jan 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[A clinic website has to win trust and book patients. Here's what Dubai medical and dental practices need — DHA-aware, bookings, and a reassuring experience. <p><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design for Medical &amp; Dental Clinics in Dubai" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Custom CRM Automations for Small Teams</title>
+      <link>https://www.swiftloop.tech/journal/custom-crm-automations-for-small-teams</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/custom-crm-automations-for-small-teams</guid>
+      <pubDate>Fri, 16 Jan 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[A CRM should work for you, not the other way around. Here's how the right automations turn a contact list into a system that sells. <p><img src="https://images.unsplash.com/photo-1552581234-26160f608093?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Custom CRM Automations for Small Teams" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>From Inquiry to Invoice: Automating the Client Journey</title>
+      <link>https://www.swiftloop.tech/journal/from-inquiry-to-invoice-automating-client-journey</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/from-inquiry-to-invoice-automating-client-journey</guid>
+      <pubDate>Fri, 09 Jan 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[The path from first enquiry to paid invoice is full of manual steps that leak time and deals. Here's how to automate the whole journey. <p><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="From Inquiry to Invoice: Automating the Client Journey" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design in Dubai: What Premium Actually Costs in 2026</title>
+      <link>https://www.swiftloop.tech/journal/web-design-in-dubai-what-premium-costs</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-in-dubai-what-premium-costs</guid>
+      <pubDate>Fri, 02 Jan 2026 09:00:00 +0400</pubDate>
+      <description><![CDATA[A clear breakdown of what a custom website costs in Dubai in 2026 — and why the cheapest quote is rarely the cheapest outcome. <p><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design in Dubai: What Premium Actually Costs in 2026" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>How to Photograph and Present Jewelry for the Web</title>
+      <link>https://www.swiftloop.tech/journal/how-to-photograph-jewelry-for-the-web</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/how-to-photograph-jewelry-for-the-web</guid>
+      <pubDate>Fri, 26 Dec 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Your photography is your sales floor online. A practical guide to shooting and presenting jewelry so it sells at a premium. <p><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="How to Photograph and Present Jewelry for the Web" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design for Restaurants &amp; Cafés in Dubai</title>
+      <link>https://www.swiftloop.tech/journal/web-design-restaurants-cafes-dubai</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-restaurants-cafes-dubai</guid>
+      <pubDate>Fri, 19 Dec 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Dubai's dining scene is fierce. Here's what a restaurant or café website needs — menus, reservations, delivery and brand — to fill tables, not just look pretty. <p><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design for Restaurants &amp; Cafés in Dubai" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Booking Systems for Studios and Boutique Services</title>
+      <link>https://www.swiftloop.tech/journal/booking-systems-for-studios-and-services</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/booking-systems-for-studios-and-services</guid>
+      <pubDate>Fri, 12 Dec 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[A good booking system fills your calendar while you sleep — and a bad one loses customers at the last step. Here's what separates them. <p><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Booking Systems for Studios and Boutique Services" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Email &amp; DM Automation That Doesn&#x27;t Feel Robotic</title>
+      <link>https://www.swiftloop.tech/journal/email-dm-automation-that-doesnt-feel-robotic</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/email-dm-automation-that-doesnt-feel-robotic</guid>
+      <pubDate>Fri, 05 Dec 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Automated messages save hours but risk sounding like spam. Here's how to automate email and DMs while keeping every message feeling human. <p><img src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Email &amp; DM Automation That Doesn&#x27;t Feel Robotic" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Launching a New Business in Dubai: Your Digital Presence Checklist</title>
+      <link>https://www.swiftloop.tech/journal/new-business-website-checklist-dubai</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/new-business-website-checklist-dubai</guid>
+      <pubDate>Fri, 28 Nov 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Just set up a free zone or mainland company in Dubai? Here's the practical digital checklist to go from licence to a presence that actually wins customers. <p><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Launching a New Business in Dubai: Your Digital Presence Checklist" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Watch Resale Websites: Building Trust for Pre-Owned Timepieces</title>
+      <link>https://www.swiftloop.tech/journal/watch-resale-websites-building-trust</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/watch-resale-websites-building-trust</guid>
+      <pubDate>Fri, 21 Nov 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Selling pre-owned luxury watches online lives or dies on trust. Here's how to build a watch resale site that buyers believe. <p><img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Watch Resale Websites: Building Trust for Pre-Owned Timepieces" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Websites for DIFC Finance &amp; Professional Services Firms</title>
+      <link>https://www.swiftloop.tech/journal/web-design-difc-financial-firms</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-difc-financial-firms</guid>
+      <pubDate>Fri, 14 Nov 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[In the DIFC, your website signals institutional credibility. Here's what finance and professional firms need to look the part to sophisticated clients. <p><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Websites for DIFC Finance &amp; Professional Services Firms" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Product Configurators: Custom Web Apps That Let Customers Build Their Own</title>
+      <link>https://www.swiftloop.tech/journal/product-configurators-custom-web-apps</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/product-configurators-custom-web-apps</guid>
+      <pubDate>Fri, 07 Nov 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[A configurator lets customers design their own product on your site — and it sells. Here's how they work and when they're worth building. <p><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Product Configurators: Custom Web Apps That Let Customers Build Their Own" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Custom AI Systems vs SaaS Subscriptions: When to Build Your Own</title>
+      <link>https://www.swiftloop.tech/journal/custom-ai-systems-vs-saas-subscriptions</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/custom-ai-systems-vs-saas-subscriptions</guid>
+      <pubDate>Fri, 31 Oct 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Stacking monthly subscriptions adds up fast and never fits perfectly. Here's when a custom system beats renting one — and when it doesn't. <p><img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Custom AI Systems vs SaaS Subscriptions: When to Build Your Own" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design for Creative Brands in Dubai Design District (d3)</title>
+      <link>https://www.swiftloop.tech/journal/web-design-dubai-design-district-d3</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-dubai-design-district-d3</guid>
+      <pubDate>Fri, 24 Oct 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[In d3, your website is part of your portfolio. Here's what creative and design-led brands in Dubai Design District need from a site that matches the address. <p><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design for Creative Brands in Dubai Design District (d3)" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Selling Luxury Online: Why Your Site Needs More Than Pretty Photos</title>
+      <link>https://www.swiftloop.tech/journal/selling-luxury-online-beyond-pretty-photos</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/selling-luxury-online-beyond-pretty-photos</guid>
+      <pubDate>Fri, 17 Oct 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Great photography gets attention. Selling luxury online takes pacing, trust and restraint. Here's what actually closes the high-value sale. <p><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Selling Luxury Online: Why Your Site Needs More Than Pretty Photos" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design for Beauty &amp; Wellness Studios in Dubai</title>
+      <link>https://www.swiftloop.tech/journal/web-design-for-beauty-wellness-studios-dubai</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-for-beauty-wellness-studios-dubai</guid>
+      <pubDate>Fri, 10 Oct 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[For a salon, spa or wellness studio, the website is your booking floor. Here's how to build one that fills the calendar and feels premium. <p><img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design for Beauty &amp; Wellness Studios in Dubai" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Voice AI Agents for Booking and Support: Do They Actually Work?</title>
+      <link>https://www.swiftloop.tech/journal/voice-ai-agents-booking-support</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/voice-ai-agents-booking-support</guid>
+      <pubDate>Fri, 03 Oct 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Voice AI can now answer calls, book appointments and handle support naturally. Here's where it works, where it doesn't, and how to deploy it well. <p><img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Voice AI Agents for Booking and Support: Do They Actually Work?" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Ramadan &amp; Eid Campaign Websites in the UAE: Planning Seasonal Pages That Convert</title>
+      <link>https://www.swiftloop.tech/journal/ramadan-eid-campaign-websites-uae</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/ramadan-eid-campaign-websites-uae</guid>
+      <pubDate>Fri, 26 Sep 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Ramadan and Eid are the UAE's biggest commercial moments. Here's how to plan seasonal landing pages and campaigns that respect the season and sell. <p><img src="https://images.unsplash.com/photo-1532635241-17e820acc59f?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Ramadan &amp; Eid Campaign Websites in the UAE: Planning Seasonal Pages That Convert" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design for Jewelry Businesses in Dubai</title>
+      <link>https://www.swiftloop.tech/journal/web-design-for-jewelry-businesses-dubai</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-for-jewelry-businesses-dubai</guid>
+      <pubDate>Fri, 19 Sep 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[What separates a jewelry website that sells from one that just looks nice. A guide for Dubai jewelers building online. <p><img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design for Jewelry Businesses in Dubai" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design for Real Estate Companies in Dubai</title>
+      <link>https://www.swiftloop.tech/journal/web-design-for-real-estate-companies-dubai</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-for-real-estate-companies-dubai</guid>
+      <pubDate>Fri, 12 Sep 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Dubai real estate moves fast and sells on trust. Here's what a property website needs to capture serious buyers and never lose a lead. <p><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design for Real Estate Companies in Dubai" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>The Cost of a Slow or Outdated Website (in Lost Revenue)</title>
+      <link>https://www.swiftloop.tech/journal/cost-of-a-slow-or-outdated-website</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/cost-of-a-slow-or-outdated-website</guid>
+      <pubDate>Fri, 05 Sep 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[An old, slow website isn't free just because you already paid for it. Here's the real, ongoing cost — and how to know if it's time to rebuild. <p><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="The Cost of a Slow or Outdated Website (in Lost Revenue)" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Automating Invoices, Reports and Admin: Buy Back Your Week</title>
+      <link>https://www.swiftloop.tech/journal/automating-invoices-reports-admin</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/automating-invoices-reports-admin</guid>
+      <pubDate>Fri, 29 Aug 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Admin doesn't grow your business — it just has to get done. Here's how to automate invoicing, reporting and busywork so it does itself. <p><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Automating Invoices, Reports and Admin: Buy Back Your Week" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Accessibility and Why It Matters for Premium Brands</title>
+      <link>https://www.swiftloop.tech/journal/web-accessibility-for-premium-brands</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-accessibility-for-premium-brands</guid>
+      <pubDate>Fri, 22 Aug 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Accessibility isn't just compliance — it's craft, reach and reputation. Here's why premium brands should care, and what it actually involves. <p><img src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Accessibility and Why It Matters for Premium Brands" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Web Design for Fit-Out Companies in Dubai</title>
+      <link>https://www.swiftloop.tech/journal/web-design-for-fit-out-companies-dubai</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/web-design-for-fit-out-companies-dubai</guid>
+      <pubDate>Fri, 15 Aug 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Fit-out is a crowded, high-value market in Dubai. A sharp website is how you prove capability before the first site visit. Here's how. <p><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Web Design for Fit-Out Companies in Dubai" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Shopify, Webflow, or Custom: Which Should You Build On?</title>
+      <link>https://www.swiftloop.tech/journal/shopify-webflow-or-custom</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/shopify-webflow-or-custom</guid>
+      <pubDate>Fri, 08 Aug 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Three popular ways to build a site, three very different trade-offs. An honest comparison to help you pick the right foundation. <p><img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Shopify, Webflow, or Custom: Which Should You Build On?" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>AI Agents Trained on Your Knowledge Base (RAG, Explained Simply)</title>
+      <link>https://www.swiftloop.tech/journal/ai-agents-rag-explained-simply</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/ai-agents-rag-explained-simply</guid>
+      <pubDate>Fri, 01 Aug 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[What does it mean to train an AI on your own business? RAG explained in plain language — and why it stops AI from making things up. <p><img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="AI Agents Trained on Your Knowledge Base (RAG, Explained Simply)" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>How Much Should a UAE Business Spend on a Website?</title>
+      <link>https://www.swiftloop.tech/journal/how-much-should-uae-business-spend-on-website</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/how-much-should-uae-business-spend-on-website</guid>
+      <pubDate>Fri, 25 Jul 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Not 'what does a website cost' but 'what should you invest.' A framework for deciding the right budget for your business. <p><img src="https://images.unsplash.com/photo-1579621970795-87facc2f976d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="How Much Should a UAE Business Spend on a Website?" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Websites for Architecture Firms in the UAE</title>
+      <link>https://www.swiftloop.tech/journal/websites-for-architecture-firms-uae</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/websites-for-architecture-firms-uae</guid>
+      <pubDate>Fri, 18 Jul 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[An architecture firm's website should feel like its buildings — considered, spatial, confident. Here's what makes one work. <p><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Websites for Architecture Firms in the UAE" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Headless CMS Explained for Business Owners</title>
+      <link>https://www.swiftloop.tech/journal/headless-cms-explained-for-business-owners</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/headless-cms-explained-for-business-owners</guid>
+      <pubDate>Fri, 11 Jul 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[You keep hearing 'headless CMS' from developers. Here's what it actually means for your business — without the jargon. <p><img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Headless CMS Explained for Business Owners" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Automating Lead Follow-Up So No Inquiry Goes Cold</title>
+      <link>https://www.swiftloop.tech/journal/automating-lead-follow-up</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/automating-lead-follow-up</guid>
+      <pubDate>Fri, 04 Jul 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Most leads are lost to slow or forgotten follow-up, not bad products. Here's how to automate the chase without sounding like a robot. <p><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Automating Lead Follow-Up So No Inquiry Goes Cold" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Conversion-Focused Design: What Actually Moves the Needle</title>
+      <link>https://www.swiftloop.tech/journal/conversion-focused-design-what-moves-the-needle</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/conversion-focused-design-what-moves-the-needle</guid>
+      <pubDate>Fri, 27 Jun 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[A beautiful site that doesn't convert is expensive art. Here's what design choices actually turn visitors into customers. <p><img src="https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Conversion-Focused Design: What Actually Moves the Needle" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Portfolio Websites for Interior Designers</title>
+      <link>https://www.swiftloop.tech/journal/portfolio-websites-for-interior-designers</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/portfolio-websites-for-interior-designers</guid>
+      <pubDate>Fri, 20 Jun 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[An interior designer's portfolio is their reputation made visible. Here's how to build one that wins the kind of client you want. <p><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Portfolio Websites for Interior Designers" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Bilingual Websites (English/Arabic): What RTL Design Really Involves</title>
+      <link>https://www.swiftloop.tech/journal/bilingual-arabic-english-websites-rtl</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/bilingual-arabic-english-websites-rtl</guid>
+      <pubDate>Fri, 13 Jun 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Building a proper Arabic/English website is more than translation. Here's what right-to-left design really takes — and why it matters in the UAE. <p><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Bilingual Websites (English/Arabic): What RTL Design Really Involves" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>WhatsApp Bots for UAE Businesses: A Practical Guide</title>
+      <link>https://www.swiftloop.tech/journal/whatsapp-bots-for-uae-businesses</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/whatsapp-bots-for-uae-businesses</guid>
+      <pubDate>Fri, 06 Jun 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[WhatsApp is where UAE customers actually talk. Here's how a WhatsApp bot works, what it can do, and how to keep it from feeling robotic. <p><img src="https://images.unsplash.com/photo-1611746872915-64382b5c76da?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="WhatsApp Bots for UAE Businesses: A Practical Guide" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>How Long Does It Take to Build a Custom Website in the UAE?</title>
+      <link>https://www.swiftloop.tech/journal/how-long-to-build-a-custom-website-uae</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/how-long-to-build-a-custom-website-uae</guid>
+      <pubDate>Fri, 30 May 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[A realistic timeline for a custom website in the UAE — from first call to launch — and what makes projects fast or slow. <p><img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="How Long Does It Take to Build a Custom Website in the UAE?" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Custom AI Chatbots vs Off-the-Shelf Bots: Which Do You Need?</title>
+      <link>https://www.swiftloop.tech/journal/custom-ai-chatbots-vs-off-the-shelf</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/custom-ai-chatbots-vs-off-the-shelf</guid>
+      <pubDate>Fri, 23 May 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Off-the-shelf chatbots are cheap and generic. Custom AI chatbots know your business. Here's how to choose — and where each one breaks. <p><img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Custom AI Chatbots vs Off-the-Shelf Bots: Which Do You Need?" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Custom Website vs Template: Which Is Right for Your Dubai Business?</title>
+      <link>https://www.swiftloop.tech/journal/custom-website-vs-template</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/custom-website-vs-template</guid>
+      <pubDate>Fri, 16 May 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Templates are cheap and fast — custom is built to perform. Here's how to decide which one your business actually needs. <p><img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Custom Website vs Template: Which Is Right for Your Dubai Business?" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>What Is AI Workflow Automation — and What Can It Actually Do for You?</title>
+      <link>https://www.swiftloop.tech/journal/what-is-ai-workflow-automation</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/what-is-ai-workflow-automation</guid>
+      <pubDate>Fri, 09 May 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[AI workflow automation explained without the jargon. What it is, what it replaces, and where it pays for itself in a real business. <p><img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="What Is AI Workflow Automation — and What Can It Actually Do for You?" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+    <item>
+      <title>Multi-Location Websites for UAE Businesses (Dubai, Abu Dhabi, Sharjah)</title>
+      <link>https://www.swiftloop.tech/journal/multi-location-websites-uae</link>
+      <guid isPermaLink="true">https://www.swiftloop.tech/journal/multi-location-websites-uae</guid>
+      <pubDate>Fri, 02 May 2025 09:00:00 +0400</pubDate>
+      <description><![CDATA[Running branches across the Emirates? Here's how to build one website that serves Dubai, Abu Dhabi and Sharjah without confusing customers or Google. <p><img src="https://images.unsplash.com/photo-1528702748617-c64d49f918af?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Multi-Location Websites for UAE Businesses (Dubai, Abu Dhabi, Sharjah)" /></p>]]></description>
+      <category>SwiftLoop Journal</category>
+    </item>
+  </channel>
+</rss>

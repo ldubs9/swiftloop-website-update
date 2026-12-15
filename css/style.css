@@ -1255,7 +1255,19 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .footer-brand p { color: var(--fg-dim); max-width: 30ch; margin-top: 0.9rem; font-size: 0.95rem; }
 
-.footer h4 { margin-bottom: 1rem; color: var(--fg-dim); }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.footer h3 { margin-bottom: 1rem; color: var(--fg-dim); }
 
 .footer-col a {
   display: block;
@@ -1382,9 +1394,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .folio-card.is-hidden { display: none; }
 
 .folio-card .work-media { aspect-ratio: 16 / 10; }
-
-.folio-card:nth-child(4n + 2),
-.folio-card:nth-child(4n + 3) { transform: translateY(clamp(0px, 4vw, 56px)); }
 
 /* case overlay */
 .case {
@@ -1882,6 +1891,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .jr-meta .cat { color: var(--accent-ink); }
+.jr-meta .article-author { color: var(--fg-dim); }
 .jr-meta .dot { width: 3px; height: 3px; border-radius: 50%; background: var(--label-dim); }
 
 /* card grid */
