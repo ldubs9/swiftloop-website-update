@@ -133,6 +133,49 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
+  /* ---------- inner-page hero ----------
+     Portfolio, systems and the journal open on the same stage: the ring of
+     the mark drawn behind the title, and a rail of telemetry under it. Added
+     here, once, so the three pages cannot drift apart. */
+  var pageHero = document.querySelector(".folio-hero, .systems-hero");
+  if (pageHero) {
+    pageHero.classList.add("page-hero");
+    var NS = "http://www.w3.org/2000/svg";
+    var pageRing = document.createElementNS(NS, "svg");
+    pageRing.setAttribute("class", "page-ring");
+    pageRing.setAttribute("viewBox", "0 0 100 100");
+    pageRing.setAttribute("aria-hidden", "true");
+    var ringCircle = document.createElementNS(NS, "circle");
+    ringCircle.setAttribute("cx", "50");
+    ringCircle.setAttribute("cy", "50");
+    ringCircle.setAttribute("r", "38");
+    ringCircle.setAttribute("pathLength", "100");
+    pageRing.appendChild(ringCircle);
+    pageHero.insertBefore(pageRing, pageHero.firstChild);
+
+    var here = document.querySelector(".nav-links a.is-active");
+    var pageRail = document.createElement("div");
+    pageRail.className = "page-rail mono";
+    pageRail.innerHTML =
+      "<span>SwiftLoop / <b>" + (here ? here.textContent.trim() : "Studio") + "</b></span>" +
+      '<span class="page-rail-geo">25.16°N / 55.20°E</span>' +
+      "<span>DXB <b data-clock>--:--:--</b></span>" +
+      '<span class="page-rail-cue" aria-hidden="true">Scroll</span>';
+    pageHero.appendChild(pageRail);
+
+    // two frames, so the ring's start state is painted before it is released
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { pageHero.classList.add("is-in"); });
+    });
+
+    if (canScrub) {
+      gsap.to(pageRing, {
+        yPercent: 22, rotation: 70, ease: "none",
+        scrollTrigger: { trigger: pageHero, start: "top top", end: "bottom top", scrub: 0.6 },
+      });
+    }
+  }
+
   /* ---------- Dubai clock ----------
      Truthful telemetry: the studio's local time, wherever the reader is. */
   var footBase = document.querySelector(".footer-base");
@@ -163,7 +206,7 @@
   /* ---------- arrival flags ----------
      One observer marks things as arrived; the stylesheet does the rest (the
      hairlines drawing in, the footer wordmark rising, the glyphs tracing). */
-  var arrivals = document.querySelectorAll(".section-head, .split, .footer, .system-preview-item, [data-inview]");
+  var arrivals = document.querySelectorAll(".section-head, .split, .footer, .system-preview-item, .system-card, .advisory-steps, .folio-card, [data-inview]");
   if (arrivals.length) {
     if (typeof IntersectionObserver !== "undefined") {
       var arrive = new IntersectionObserver(function (entries) {
@@ -239,14 +282,14 @@
   function heroIntro() {
     announceIntro();
     if (!hasGSAP || reduceMotion) return;
-    var lines = document.querySelectorAll(".hero .line-mask > span, .folio-hero .line-mask > span");
+    var lines = document.querySelectorAll(".hero .line-mask > span, .folio-hero .line-mask > span, .systems-hero .line-mask > span");
     if (lines.length) {
       gsap.fromTo(lines,
         { yPercent: 110 },
         { yPercent: 0, duration: 1.1, ease: "power4.out", stagger: 0.09, delay: 0.05 }
       );
     }
-    var heroReveals = document.querySelectorAll(".hero .gs-reveal, .folio-hero .gs-reveal");
+    var heroReveals = document.querySelectorAll(".hero .gs-reveal, .folio-hero .gs-reveal, .systems-hero .gs-reveal");
     if (heroReveals.length) {
       gsap.to(heroReveals, {
         opacity: 1, y: 0, duration: 0.9, ease: "power3.out", stagger: 0.08, delay: 0.55,
@@ -339,7 +382,7 @@
     // batched, so siblings that arrive together rise one after another rather
     // than as a block
     var revealEls = gsap.utils.toArray(".gs-reveal").filter(function (el) {
-      return !el.closest(".hero") && !el.closest(".folio-hero"); // handled by intro
+      return !el.closest(".hero") && !el.closest(".folio-hero") && !el.closest(".systems-hero"); // handled by intro
     });
     if (revealEls.length) {
       ScrollTrigger.batch(revealEls, {
@@ -469,7 +512,7 @@
 
   // the wash of signal on the system cards follows the pointer
   if (finePointer) {
-    document.querySelectorAll(".system-preview-item").forEach(function (card) {
+    document.querySelectorAll(".system-preview-item, .system-card").forEach(function (card) {
       card.addEventListener("pointermove", function (e) {
         var r = card.getBoundingClientRect();
         card.style.setProperty("--mx", (e.clientX - r.left) + "px");

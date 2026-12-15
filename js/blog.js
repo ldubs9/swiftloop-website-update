@@ -1,11 +1,16 @@
-/* SwiftLoop Journal — listing: Supabase fetch, Flip filtering, search, reveals */
+/* SwiftLoop Journal — the listing: featured entry, topic filters, search,
+   and a grid that loads a page at a time.
+
+   The list comes from /journal/articles.json, which scripts/prerender.mjs
+   writes from the markdown and which holds live entries only. If that file
+   cannot be read, the Supabase table is asked instead. */
 (function () {
   "use strict";
 
   var hasGSAP = typeof gsap !== "undefined";
-  var hasFlip = hasGSAP && typeof Flip !== "undefined";
+  var hasST = hasGSAP && typeof ScrollTrigger !== "undefined";
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (hasFlip) gsap.registerPlugin(Flip);
+  var motion = hasST && !reduceMotion;
 
   var grid = document.getElementById("jrGrid");
   var featuredWrap = document.getElementById("jrFeatured");
@@ -13,15 +18,21 @@
   var searchInput = document.getElementById("jrSearch");
   var countEl = document.getElementById("jrCount");
   var footCount = document.getElementById("jrFootCount");
+  var moreBtn = document.getElementById("jrMore");
+  if (!grid) return;
 
-  var ALL = [];
+  var PAGE = 12;
+  var ALL = [];      // every live entry, newest first
+  var REST = [];     // everything but the featured entry
+  var matches = [];  // REST after the topic filter and the search
+  var shown = 0;
   var activeCat = "all";
   var query = "";
 
   /* ---------- helpers ---------- */
   function fmtDate(iso) {
     try {
-      return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric" }).format(new Date(iso));
+      return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Dubai" }).format(new Date(iso));
     } catch (e) {
       return "";
     }
@@ -33,6 +44,8 @@
       .replace(/"/g, "&quot;");
   }
 
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+
   function metaRow(a) {
     return (
       '<span class="cat">' + esc(a.category) + "</span>" +
@@ -43,11 +56,16 @@
 
   function stateBlock(title, html) {
     grid.innerHTML = '<div class="jr-state"><h3>' + esc(title) + "</h3>" + (html || "") + "</div>";
+    if (moreBtn) moreBtn.hidden = true;
+  }
+
+  function refresh() {
+    if (window.slQueueRefresh) window.slQueueRefresh(80);
   }
 
   /* ---------- render ---------- */
   function renderFeatured(a) {
-    if (!a) return;
+    if (!a || !featuredWrap) return;
     var el = document.createElement("a");
     el.className = "jr-featured-card";
     el.href = "/journal/" + a.slug;
@@ -64,19 +82,24 @@
       "</div>";
     featuredWrap.innerHTML = "";
     featuredWrap.appendChild(el);
-    if (hasGSAP && !reduceMotion) {
+    if (motion) {
       gsap.from(el, { opacity: 0, y: 40, duration: 0.9, ease: "power3.out" });
+      var img = el.querySelector("img");
+      if (img) {
+        gsap.fromTo(img, { yPercent: -5 }, {
+          yPercent: 5, ease: "none",
+          scrollTrigger: { trigger: el, start: "top bottom", end: "bottom top", scrub: true },
+        });
+      }
     }
   }
 
   function cardMarkup(a, i) {
-    var num = String(i + 1).padStart(2, "0");
     return (
-      '<a class="jr-card" href="/journal/' + a.slug + '" data-cat="' + esc(a.category) +
-        '" data-search="' + esc((a.title + " " + a.description + " " + a.category + " " + (a.keywords || []).join(" ")).toLowerCase()) + '">' +
+      '<a class="jr-card" href="/journal/' + esc(a.slug) + '">' +
         '<div class="jr-card-media">' +
-          '<span class="jr-card-index">' + num + " / " + ALL.length + "</span>" +
-          (a.image ? '<img src="' + esc(a.image) + '" alt="' + esc(a.image_alt || a.title) + '" loading="lazy" />' : "") +
+          '<span class="jr-card-index">' + pad(i + 1) + " / " + matches.length + "</span>" +
+          (a.image ? '<img src="' + esc(a.image) + '" alt="' + esc(a.image_alt || a.title) + '" loading="lazy" decoding="async" />' : "") +
         "</div>" +
         '<div class="jr-card-body">' +
           '<div class="jr-meta">' + metaRow(a) + "</div>" +
@@ -87,82 +110,90 @@
     );
   }
 
-  function renderGrid(list) {
-    grid.innerHTML = list.map(cardMarkup).join("");
-    revealCards();
-    if (hasGSAP && typeof ScrollTrigger !== "undefined") ScrollTrigger.refresh();
-  }
-
-  function revealCards() {
-    if (!hasGSAP || reduceMotion || typeof ScrollTrigger === "undefined") return;
-    var cards = grid.querySelectorAll(".jr-card");
-    gsap.set(cards, { opacity: 0, y: 36 });
+  function reveal(cards) {
+    if (!motion || !cards.length) return;
+    gsap.set(cards, { opacity: 0, y: 32 });
     ScrollTrigger.batch(cards, {
-      start: "top 92%",
+      start: "top 94%",
+      once: true,
       onEnter: function (batch) {
         gsap.to(batch, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out", stagger: 0.06, overwrite: true });
       },
     });
   }
 
+  function paintCount() {
+    if (footCount) {
+      footCount.innerHTML = matches.length
+        ? "Showing <b>" + shown + "</b> of " + matches.length + (matches.length === 1 ? " entry" : " entries")
+        : "";
+    }
+    if (moreBtn) {
+      var left = matches.length - shown;
+      moreBtn.hidden = left <= 0;
+      if (left > 0) moreBtn.querySelector("[data-more-count]").textContent = Math.min(PAGE, left);
+    }
+  }
+
+  // draw the first page of the current matches
+  function renderGrid() {
+    if (!matches.length) {
+      shown = 0;
+      grid.innerHTML = '<div class="jr-state jr-empty"><h3>Nothing here yet</h3><p>No entries match that. Try another topic or clear the search.</p></div>';
+      paintCount();
+      refresh();
+      return;
+    }
+    shown = Math.min(PAGE, matches.length);
+    grid.innerHTML = matches.slice(0, shown).map(cardMarkup).join("");
+    reveal(grid.querySelectorAll(".jr-card"));
+    paintCount();
+    refresh();
+  }
+
+  function loadMore() {
+    var from = shown;
+    shown = Math.min(shown + PAGE, matches.length);
+    var holder = document.createElement("div");
+    holder.innerHTML = matches.slice(from, shown).map(function (a, i) { return cardMarkup(a, from + i); }).join("");
+    var added = Array.prototype.slice.call(holder.children);
+    added.forEach(function (c) { grid.appendChild(c); });
+    reveal(added);
+    paintCount();
+    refresh();
+    // keyboard users continue from the first entry that was added
+    if (added[0] && document.activeElement === moreBtn) added[0].focus({ preventScroll: true });
+  }
+
+  function applyFilter() {
+    var q = query;
+    matches = REST.filter(function (a) {
+      if (activeCat !== "all" && a.category !== activeCat) return false;
+      return !q || a._search.indexOf(q) !== -1;
+    });
+    renderGrid();
+  }
+
   function buildFilters() {
-    var counts = { all: ALL.length };
-    ALL.forEach(function (a) { counts[a.category] = (counts[a.category] || 0) + 1; });
-    var cats = Object.keys(counts).filter(function (c) { return c !== "all"; }).sort();
-    var html = '<button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All<sup>' + counts.all + "</sup></button>";
+    if (!filtersWrap) return;
+    var counts = {};
+    REST.forEach(function (a) { counts[a.category] = (counts[a.category] || 0) + 1; });
+    var cats = Object.keys(counts).sort();
+    var html = '<button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All<sup>' + REST.length + "</sup></button>";
     cats.forEach(function (c) {
       html += '<button type="button" class="filter-btn" data-filter="' + esc(c) + '" aria-pressed="false">' + esc(c) + "<sup>" + counts[c] + "</sup></button>";
     });
     filtersWrap.innerHTML = html;
-    filtersWrap.querySelectorAll(".filter-btn").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        filtersWrap.querySelectorAll(".filter-btn").forEach(function (b) {
-          b.classList.remove("is-active");
-          b.setAttribute("aria-pressed", "false");
-        });
-        btn.classList.add("is-active");
-        btn.setAttribute("aria-pressed", "true");
-        activeCat = btn.getAttribute("data-filter");
-        applyFilter();
+    filtersWrap.addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest(".filter-btn") : null;
+      if (!btn) return;
+      filtersWrap.querySelectorAll(".filter-btn").forEach(function (b) {
+        b.classList.toggle("is-active", b === btn);
+        b.setAttribute("aria-pressed", String(b === btn));
       });
+      activeCat = btn.getAttribute("data-filter");
+      applyFilter();
     });
-  }
-
-  function applyFilter() {
-    var cards = Array.prototype.slice.call(grid.querySelectorAll(".jr-card"));
-    if (!cards.length) return;
-    var state = hasFlip && !reduceMotion ? Flip.getState(cards) : null;
-    var shown = 0;
-    cards.forEach(function (card) {
-      var matchCat = activeCat === "all" || card.getAttribute("data-cat") === activeCat;
-      var matchQuery = !query || card.getAttribute("data-search").indexOf(query) !== -1;
-      var show = matchCat && matchQuery;
-      card.classList.toggle("is-hidden", !show);
-      if (show) shown++;
-    });
-
-    if (footCount) footCount.innerHTML = "Showing <b>" + shown + "</b> of " + ALL.length + " entries";
-
-    if (state) {
-      Flip.from(state, {
-        duration: 0.55, ease: "power3.inOut", stagger: 0.015, absolute: true,
-        onEnter: function (els) { return gsap.fromTo(els, { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.45 }); },
-        onLeave: function (els) { return gsap.to(els, { opacity: 0, scale: 0.94, duration: 0.3 }); },
-      });
-    }
-
-    if (shown === 0) {
-      var existing = grid.querySelector(".jr-state");
-      if (!existing) {
-        var d = document.createElement("div");
-        d.className = "jr-state jr-empty";
-        d.innerHTML = "<h3>Nothing here yet</h3><p>No entries match that filter. Try another topic or clear your search.</p>";
-        grid.appendChild(d);
-      }
-    } else {
-      var empty = grid.querySelector(".jr-empty");
-      if (empty) empty.remove();
-    }
   }
 
   function countUp(n) {
@@ -180,45 +211,70 @@
       t = setTimeout(function () { query = searchInput.value.trim().toLowerCase(); applyFilter(); }, 140);
     });
   }
+  if (moreBtn) moreBtn.addEventListener("click", loadMore);
 
   /* ---------- load ---------- */
-  function notConfigured() {
-    featuredWrap.innerHTML = "";
-    stateBlock("Connect Supabase to go live", "<p>Add your project URL and anon key in <code>/js/supabase-config.js</code>, then run <code>supabase/schema.sql</code> and <code>supabase/seed.sql</code>. The journal reads published entries automatically.</p>");
-    if (footCount) footCount.textContent = "";
+  function start(rows) {
+    var now = Date.now();
+    // the file only ever holds live entries; the date check is a second lock
+    ALL = (rows || []).filter(function (a) { return a && a.slug && new Date(a.published_at).getTime() <= now; });
+    ALL.sort(function (a, b) { return a.published_at < b.published_at ? 1 : a.published_at > b.published_at ? -1 : 0; });
+    if (!ALL.length) { stateBlock("No entries yet", "<p>The first entries are on their way.</p>"); return; }
+    ALL.forEach(function (a) {
+      a._search = (a.title + " " + a.description + " " + a.category + " " + (a.keywords || []).join(" ")).toLowerCase();
+    });
+
+    countUp(ALL.length);
+    renderFeatured(ALL[0]);
+    REST = ALL.slice(1);
+    buildFilters();
+    applyFilter();
   }
 
-  function load() {
-    var cfg = window.SUPABASE_CONFIG || {};
-    if (!cfg.url || !cfg.anonKey || cfg.url.indexOf("YOUR-") !== -1 || typeof supabase === "undefined") {
-      notConfigured();
-      return;
-    }
-    var client = supabase.createClient(cfg.url, cfg.anonKey);
-    client
-      .from("swiftloop_articles")
-      .select("slug,title,description,category,keywords,read_time,image,image_alt,published_at,featured")
-      .eq("published", true)
-      .lte("published_at", new Date().toISOString()) // hide scheduled (future-dated) posts until live
-      .order("published_at", { ascending: false })
-      .then(function (res) {
-        if (res.error) { stateBlock("Couldn't load the journal", "<p>" + esc(res.error.message) + "</p>"); return; }
-        ALL = res.data || [];
-        if (!ALL.length) { stateBlock("No entries yet", "<p>Run <code>supabase/seed.sql</code> to publish the journal.</p>"); return; }
+  function script(src) {
+    return new Promise(function (resolve, reject) {
+      var el = document.createElement("script");
+      el.src = src;
+      el.onload = resolve;
+      el.onerror = function () { reject(new Error("The journal list could not be loaded.")); };
+      document.head.appendChild(el);
+    });
+  }
 
-        countUp(ALL.length);
-        var featured = ALL.filter(function (a) { return a.featured; })[0] || ALL[0];
-        renderFeatured(featured);
-        // grid excludes the featured entry
-        var rest = ALL.filter(function (a) { return a.slug !== featured.slug; });
-        renderGrid(rest);
-        buildFilters();
-        if (footCount) footCount.innerHTML = "Showing <b>" + rest.length + "</b> of " + ALL.length + " entries";
+  // the fallback: nothing of it is downloaded unless the list file is missing
+  function fromSupabase() {
+    return script("/js/supabase-config.js")
+      .then(function () { return script("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"); })
+      .then(function () {
+        var cfg = window.SUPABASE_CONFIG || {};
+        if (!cfg.url || !cfg.anonKey || cfg.url.indexOf("YOUR-") !== -1 || typeof supabase === "undefined") {
+          throw new Error("The journal list could not be loaded.");
+        }
+        return supabase.createClient(cfg.url, cfg.anonKey)
+          .from("swiftloop_articles")
+          .select("slug,title,description,category,keywords,read_time,image,image_alt,published_at")
+          .eq("published", true)
+          .lte("published_at", new Date().toISOString())
+          .order("published_at", { ascending: false });
       })
-      .catch(function (err) {
-        stateBlock("Couldn't load the journal", "<p>" + esc(err && err.message ? err.message : String(err)) + "</p>");
+      .then(function (res) {
+        if (res.error) throw new Error(res.error.message);
+        return res.data || [];
       });
   }
 
-  load();
+  fetch("/journal/articles.json", { credentials: "same-origin" })
+    .then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    })
+    .catch(fromSupabase)
+    .then(start)
+    .catch(function (err) {
+      // the entries written into the page stay as they are; only say so if
+      // there are none to fall back on
+      if (!grid.querySelector(".jr-card")) {
+        stateBlock("Couldn't load the journal", "<p>" + esc(err && err.message ? err.message : String(err)) + "</p>");
+      }
+    });
 })();

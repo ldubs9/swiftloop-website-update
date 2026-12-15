@@ -187,6 +187,26 @@
   var buttons = document.querySelectorAll(".filter-btn");
   var countEl = document.getElementById("gridCount");
 
+  // Cards still waiting for their scroll reveal would have that reveal fire
+  // in the middle of a re-layout and cut the move short, leaving a card out
+  // of line. Before the first filter or view change, finish every reveal and
+  // retire its trigger, so only one thing is ever moving a card.
+  var settled = false;
+  function settle() {
+    if (settled) return;
+    settled = true;
+    if (typeof ScrollTrigger !== "undefined") {
+      ScrollTrigger.getAll().forEach(function (st) {
+        if (cards.indexOf(st.trigger) !== -1) st.kill();
+      });
+    }
+    if (hasGSAP) {
+      gsap.killTweensOf(cards);
+      gsap.set(cards, { opacity: 1, y: 0 });
+    }
+    cards.forEach(function (c) { c.classList.add("is-in"); });
+  }
+
   buttons.forEach(function (btn) {
     btn.addEventListener("click", function () {
       var filter = btn.getAttribute("data-filter");
@@ -197,6 +217,7 @@
       btn.classList.add("is-active");
       btn.setAttribute("aria-pressed", "true");
 
+      settle();
       var state = hasFlip && !reduceMotion ? Flip.getState(cards) : null;
       var shown = 0;
 
@@ -224,6 +245,60 @@
       }
     });
   });
+
+  /* ---------- grid / index ----------
+     The index is the same cards restyled as a list of names (css/style.css),
+     so filtering and the case overlay work in it unchanged. */
+  var viewButtons = document.querySelectorAll(".view-btn");
+  var preview = null;
+
+  function setView(view) {
+    var list = view === "list";
+    if (grid.classList.contains("is-list") === list) return;
+    settle();
+    var state = hasFlip && !reduceMotion ? Flip.getState(cards) : null;
+    grid.classList.toggle("is-list", list);
+    viewButtons.forEach(function (b) {
+      var on = b.getAttribute("data-view") === view;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
+    if (preview) preview.classList.remove("is-active");
+    if (state) Flip.from(state, { duration: 0.6, ease: "power3.inOut", stagger: 0.012, absolute: true, nested: true });
+    if (window.slQueueRefresh) window.slQueueRefresh(700);
+  }
+
+  viewButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () { setView(btn.getAttribute("data-view")); });
+  });
+
+  if (viewButtons.length && hasGSAP && !reduceMotion && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    preview = document.createElement("div");
+    preview.className = "folio-preview";
+    preview.setAttribute("aria-hidden", "true");
+    var previewImg = document.createElement("img");
+    previewImg.alt = "";
+    preview.appendChild(previewImg);
+    document.body.appendChild(preview);
+    var px = gsap.quickTo(preview, "x", { duration: 0.5, ease: "power3.out" });
+    var py = gsap.quickTo(preview, "y", { duration: 0.5, ease: "power3.out" });
+
+    grid.addEventListener("pointermove", function (e) {
+      if (e.pointerType !== "mouse" || !grid.classList.contains("is-list")) return;
+      var card = e.target.closest ? e.target.closest(".folio-card") : null;
+      preview.classList.toggle("is-active", !!card);
+      if (!card) return;
+      var src = card.querySelector("img").getAttribute("src");
+      if (previewImg.getAttribute("src") !== src) previewImg.setAttribute("src", src);
+      // to the right of the cursor, kept inside the window
+      var w = preview.offsetWidth;
+      var h = preview.offsetHeight;
+      px(Math.min(e.clientX + 28, window.innerWidth - w - 16));
+      py(Math.max(16, Math.min(e.clientY - h / 2, window.innerHeight - h - 16)));
+    });
+    grid.addEventListener("pointerleave", function () { preview.classList.remove("is-active"); });
+    window.addEventListener("scroll", function () { preview.classList.remove("is-active"); }, { passive: true });
+  }
 
   /* ---------- case overlay ---------- */
   var overlay = document.getElementById("case");

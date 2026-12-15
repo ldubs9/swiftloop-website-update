@@ -72,10 +72,11 @@
       <a href="/#services">Services</a>
       <a href="/#process">Process</a>
       <a href="/portfolio">Portfolio</a>
+      <a href="/systems">Systems</a>
       <a href="/journal" class="is-active">Journal</a>
     </nav>
     <div class="nav-tail">
-      <a href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener" class="btn btn--small nav-cta">Start a project</a>
+      <a href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20discuss%20a%20website%2C%20custom%20software%20or%20AI%20advisory%20engagement." target="_blank" rel="noopener" class="btn btn--small nav-cta">Start a conversation</a>
       <button class="theme-toggle" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.3M12 19.3v2.3M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.4 12h2.3M19.3 12h2.3M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
@@ -92,8 +93,9 @@
       <a href="/#services"><i>01</i>Services</a>
       <a href="/#process"><i>02</i>Process</a>
       <a href="/portfolio"><i>03</i>Portfolio</a>
-      <a href="/journal"><i>04</i>Journal</a>
-      <a href="/#contact"><i>05</i>Contact</a>
+      <a href="/systems"><i>04</i>Systems</a>
+      <a href="/journal"><i>05</i>Journal</a>
+      <a href="/#contact"><i>06</i>Contact</a>
     </nav>
     <div class="menu-foot mono">
       <a href="https://wa.me/971509725199" target="_blank" rel="noopener">WA +971 50 972 5199</a>
@@ -102,7 +104,7 @@
   </div>
 
   <main id="articleMain" tabindex="-1">
-    <article>
+    <article class="article">
       <header class="article-hero article-wrap">
         <a href="/journal" class="article-back">← Back to journal</a>
         <div class="jr-meta" id="artMeta"></div>
@@ -117,6 +119,8 @@
         <div class="frame" id="artFrame"></div>
       </figure>
 
+      <div class="article-layout">
+      <aside class="article-rail" id="articleRail" aria-label="In this entry"></aside>
       <div class="article-body" id="artBody">
         <p style="color:var(--fg-dim)">Fetching the entry…</p>
       </div>
@@ -129,6 +133,7 @@
           <a id="shareWa" href="#" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WA</a>
           <button id="shareCopy" aria-label="Copy link">⧉</button>
         </div>
+      </div>
       </div>
     </article>
 
@@ -160,14 +165,18 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="nav-logo">Swift<em>Loop</em><em>.</em></span>
-        <p>A web-design and AI-automation studio. Designed by hand, run by machine.</p>
+        <p>A Dubai studio for AI advisory, bespoke systems, automation and digital experiences. Strategy first. Built to work.</p>
+        <address class="footer-addr mono">Dubai, United Arab Emirates</address>
       </div>
       <div class="footer-col">
         <h3 class="mono">Studio</h3>
         <a href="/#services">Services</a>
         <a href="/#process">Process</a>
+        <a href="/#faq">FAQ</a>
         <a href="/portfolio">Portfolio</a>
+        <a href="/systems">Systems</a>
         <a href="/journal">Journal</a>
+        <a href="/docs">Knowledge</a>
       </div>
       <div class="footer-col">
         <h3 class="mono">Social</h3>
@@ -196,6 +205,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="/js/supabase-config.js"></script>
   <script src="/js/main.js" defer></script>
+  <script src="/js/reader.js" defer></script>
   <script src="/js/article.js" defer></script>
 </body>
 </html>

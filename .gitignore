@@ -28,3 +28,7 @@ build/
 # Logs
 *.log
 npm-debug.log*
+
+# Client paperwork and review folders: never in the repository
+output/invoices/
+work/

@@ -140,6 +140,7 @@
     }
 
     onScroll();
+    if (window.slReader) window.slReader(); // contents rail for the entry just written in
     loadRelated(a);
   }
 

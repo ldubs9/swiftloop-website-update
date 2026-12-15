@@ -135,14 +135,47 @@
     });
   }
 
+  /* ---------- scroll travel, read live ----------
+     The loop and the work rail hold the screen with CSS `position: sticky`
+     inside a tall section, and their progress is read off the section's own
+     box on every frame. Nothing is measured ahead of time, so nothing can go
+     stale: when a services row opens above and the page changes height, the
+     section is simply somewhere else on the next frame. (A script-driven pin
+     fixes the element at scroll positions it cached earlier, and lands on top
+     of the section above the moment those are out of date.) */
+  function follow(measure, paint, ease) {
+    var shown = -1;
+    var tick = function (time, dt) {
+      var target = Math.min(1, Math.max(0, measure()));
+      if (shown < 0) shown = target;
+      else if (shown !== target) {
+        var next = shown + (target - shown) * (1 - Math.exp(-(dt || 16.7) / ease));
+        shown = Math.abs(target - next) < 0.0004 ? target : next;
+      } else if (tick.painted) return;
+      tick.painted = true;
+      paint(shown);
+    };
+    gsap.ticker.add(tick);
+    return function () { gsap.ticker.remove(tick); };
+  }
+
+  // 0 when the section's top meets the top of the screen, 1 when its bottom
+  // meets the bottom: the stretch its sticky child holds the screen for
+  function stuckProgress(section) {
+    return function () {
+      var r = section.getBoundingClientRect();
+      var span = r.height - window.innerHeight;
+      return span > 0 ? -r.top / span : 0;
+    };
+  }
+
   /* ---------- the loop ----------
-     Wide screens: the section pins and the ring draws itself through the four
-     phases, a quarter each, then closes on its own start. Narrow or short
-     screens: no pin — the same ring, as a small gauge, fills while the phases
-     are read down the page. */
+     Wide screens: the section holds the screen and the ring draws itself
+     through the four phases, a quarter each, then closes on its own start.
+     Narrow or short screens: the same ring, as a small gauge, fills while the
+     phases are read down the page. */
   var process = document.getElementById("process");
   if (process) {
-    var pin = process.querySelector(".process-pin");
     var fill = document.getElementById("loopFill");
     var phaseEl = document.getElementById("loopPhase");
     var stepsEl = document.getElementById("processSteps");
@@ -164,7 +197,8 @@
     // the ring is drawn over the first 90% of the travel; the rest is the beat
     // where the loop is closed and "repeat" lights
     var DRAW = 0.9;
-    var fromProgress = function (p) {
+    var paintLoop = function (p) {
+      fill.style.strokeDashoffset = String(101 * (1 - Math.min(1, p / DRAW)));
       setPhase(Math.min(3, Math.floor(Math.min(p / DRAW, 0.9999) * 4)), p > DRAW + 0.03);
     };
 
@@ -172,35 +206,38 @@
       pinned: "(min-width: 961px) and (min-height: 600px)",
       flow: "(max-width: 960px), (max-height: 599px)",
     }, function (ctx) {
+      var pinned = ctx.conditions.pinned;
       process.classList.add("is-enhanced");
+      process.classList.toggle("is-pinned", pinned);
       requestAnimationFrame(function () { process.classList.add("is-live"); });
       active = -1;
       setPhase(0, false);
 
-      var tl = gsap.timeline({
-        defaults: { ease: "none" },
-        onUpdate: function () { fromProgress(tl.progress()); },
-        scrollTrigger: ctx.conditions.pinned
-          ? { trigger: pin, start: "top top", end: "+=240%", pin: true, scrub: 0.5, anticipatePin: 1 }
-          : { trigger: stepsEl, start: "top 72%", end: "bottom 58%", scrub: 0.4 },
-      });
-      tl.fromTo(fill, { strokeDashoffset: 101 }, { strokeDashoffset: 0, duration: DRAW })
-        .to({}, { duration: 1 - DRAW });
+      var stop = follow(pinned ? stuckProgress(process) : function () {
+        // from the list's top at 72% of the screen to its bottom at 58%
+        var r = stepsEl.getBoundingClientRect();
+        var vh = window.innerHeight;
+        return (vh * 0.72 - r.top) / (r.height + vh * 0.14);
+      }, paintLoop, pinned ? 140 : 110);
+      queueRefresh(0);
 
       return function () {
-        process.classList.remove("is-enhanced", "is-live");
+        stop();
+        process.classList.remove("is-enhanced", "is-live", "is-pinned");
         loopline.classList.remove("is-on");
+        fill.style.strokeDashoffset = "";
         steps.forEach(function (s, n) { s.classList.toggle("is-active", n === 0); });
         ticks.forEach(function (t) { t.classList.remove("is-on"); });
         phaseEl.textContent = "01";
+        queueRefresh(0);
       };
     });
   }
 
   /* ---------- work rail ----------
-     With a mouse and room to work in, the section pins and the scroll drives
-     the rail sideways, each image drifting against its frame. Everywhere else
-     it stays a native swipe rail. */
+     With a mouse and room to work in, the section holds the screen and the
+     scroll drives the rail sideways, each image drifting against its frame.
+     Everywhere else it stays a native swipe rail. */
   if (work && track && viewport) {
     gsap.from(track.querySelectorAll(".work-card"), {
       opacity: 0, yPercent: 9, duration: 0.95, ease: "power3.out", stagger: 0.09,
@@ -211,39 +248,47 @@
       work.classList.add("is-pinned");
       viewport.scrollLeft = 0;
 
-      var dist = function () { return Math.max(0, track.scrollWidth - window.innerWidth); };
-      var rail = gsap.to(track, {
-        x: function () { return -dist(); },
-        ease: "none",
-        scrollTrigger: {
-          trigger: work.querySelector(".work-pin"),
-          start: "top top",
-          end: function () { return "+=" + dist(); },
-          pin: true,
-          scrub: 0.6,
-          anticipatePin: 1,
-          invalidateOnRefresh: true,
-          onUpdate: function (self) { paintBar(self.progress); },
-        },
-      });
+      var cards = Array.prototype.slice.call(track.querySelectorAll(".work-card"));
+      var dist = 0;
+      var frames = [];
 
-      gsap.utils.toArray(track.querySelectorAll(".work-media img")).forEach(function (img) {
-        gsap.fromTo(img, { xPercent: -5.5 }, {
-          xPercent: 5.5, ease: "none",
-          scrollTrigger: {
-            trigger: img.closest(".work-card"),
-            containerAnimation: rail,
-            start: "left right",
-            end: "right left",
-            scrub: true,
-          },
+      // the rail's travel is also the extra height the section needs
+      var size = function () {
+        var vw = document.documentElement.clientWidth;
+        dist = Math.max(0, track.scrollWidth - vw);
+        work.style.setProperty("--rail", dist + "px");
+        frames = cards.map(function (card) {
+          return { img: card.querySelector(".work-media img"), left: card.offsetLeft, width: card.offsetWidth, vw: vw };
         });
-      });
+        queueRefresh(120);
+      };
+      size();
+      var ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(size) : null;
+      if (ro) { ro.observe(track); ro.observe(document.documentElement); }
+      else window.addEventListener("resize", size);
+
+      var stop = follow(stuckProgress(work), function (p) {
+        var x = -dist * p;
+        track.style.transform = "translate3d(" + x.toFixed(2) + "px,0,0)";
+        paintBar(p);
+        for (var i = 0; i < frames.length; i++) {
+          var f = frames[i];
+          if (!f.img) continue;
+          // 0 as the card's left edge enters on the right, 1 as its right edge leaves on the left
+          var t = Math.min(1, Math.max(0, (f.vw - (f.left + x)) / (f.vw + f.width)));
+          f.img.style.transform = "translate3d(" + (-5.5 + 11 * t).toFixed(2) + "%,0,0)";
+        }
+      }, 150);
 
       return function () {
+        stop();
+        if (ro) ro.disconnect(); else window.removeEventListener("resize", size);
         work.classList.remove("is-pinned");
-        gsap.set(track, { clearProps: "transform" });
+        work.style.removeProperty("--rail");
+        track.style.transform = "";
+        frames.forEach(function (f) { if (f.img) f.img.style.transform = ""; });
         paintBar(0);
+        queueRefresh(0);
       };
     });
   }

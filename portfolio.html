@@ -113,7 +113,7 @@
       <a href="/journal">Journal</a>
     </nav>
     <div class="nav-tail">
-      <a href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener" class="btn btn--small nav-cta">Start a project</a>
+      <a href="https://wa.me/971509725199?text=Hi%20SwiftLoop%2C%20I%27d%20like%20to%20discuss%20a%20website%2C%20custom%20software%20or%20AI%20advisory%20engagement." target="_blank" rel="noopener" class="btn btn--small nav-cta">Start a conversation</a>
       <button class="theme-toggle" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.3M12 19.3v2.3M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.4 12h2.3M19.3 12h2.3M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
@@ -154,12 +154,18 @@
     </section>
 
     <!-- filters -->
-    <div class="filters" role="group" aria-label="Filter projects" aria-controls="folioGrid">
-      <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All<sup>13</sup></button>
-      <button type="button" class="filter-btn" data-filter="ecommerce" aria-pressed="false">E-commerce<sup>4</sup></button>
-      <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI Inventory<sup>4</sup></button>
-      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web<sup>5</sup></button>
-      <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Designs<sup>4</sup></button>
+    <div class="folio-bar">
+      <div class="filters" role="group" aria-label="Filter projects" aria-controls="folioGrid">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All<sup>13</sup></button>
+        <button type="button" class="filter-btn" data-filter="ecommerce" aria-pressed="false">E-commerce<sup>4</sup></button>
+        <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI Inventory<sup>4</sup></button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web<sup>5</sup></button>
+        <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Designs<sup>4</sup></button>
+      </div>
+      <div class="view-toggle" role="group" aria-label="Layout">
+        <button type="button" class="view-btn is-active" data-view="grid" aria-pressed="true">Grid</button>
+        <button type="button" class="view-btn" data-view="list" aria-pressed="false">Index</button>
+      </div>
     </div>
 
     <!-- grid -->
@@ -391,14 +397,17 @@
       <div class="footer-brand">
         <span class="nav-logo">Swift<em>Loop</em><em>.</em></span>
         <p>A Dubai studio for AI advisory, bespoke systems, automation and digital experiences. Strategy first. Built to work.</p>
+        <address class="footer-addr mono">Dubai, United Arab Emirates</address>
       </div>
       <div class="footer-col">
         <h3 class="mono">Studio</h3>
         <a href="/#services">Services</a>
         <a href="/#process">Process</a>
+        <a href="/#faq">FAQ</a>
         <a href="/portfolio">Portfolio</a>
         <a href="/systems">Systems</a>
         <a href="/journal">Journal</a>
+        <a href="/docs">Knowledge</a>
       </div>
       <div class="footer-col">
         <h3 class="mono">Social</h3>
