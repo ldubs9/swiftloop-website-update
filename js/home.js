@@ -93,7 +93,7 @@
      become (js/scene.js reads the same travel off the same element). */
   var hero = document.getElementById("hero");
   if (hero) {
-    mm.add("(min-width: 768px)", function () {
+    mm.add("(min-width: 768px) and (min-height: 561px)", function () {
       var inner = hero.querySelector(".hero-inner");
       var fade = hero.querySelector(".hero-fade");
       var signature = document.getElementById("heroSignature");

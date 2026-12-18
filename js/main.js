@@ -292,7 +292,7 @@
     var heroReveals = document.querySelectorAll(".hero .gs-reveal, .folio-hero .gs-reveal, .systems-hero .gs-reveal");
     if (heroReveals.length) {
       gsap.to(heroReveals, {
-        opacity: 1, y: 0, duration: 0.9, ease: "power3.out", stagger: 0.08, delay: 0.55,
+        opacity: 1, y: 0, duration: 0.65, ease: "power3.out", stagger: 0.06, delay: 0.12,
       });
     }
   }
