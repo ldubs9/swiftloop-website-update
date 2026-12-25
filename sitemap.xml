@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.swiftloop.tech/journal</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -889,6 +889,16 @@
     <image:image>
       <image:loc>https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&amp;fit=crop&amp;w=1600&amp;q=80</image:loc>
       <image:title>Landing Page or Full Website: Which Do You Need First?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.swiftloop.tech/journal/quote-generators-enquiry-to-proposal</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80</image:loc>
+      <image:title>Quote Generators: From Enquiry to Priced Proposal in Minutes</image:title>
     </image:image>
   </url>
 </urlset>
